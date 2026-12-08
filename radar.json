@@ -1,0 +1,2668 @@
+{
+  "updated": "2026-12-08T13:33:10.561Z",
+  "calls": [],
+  "funders": [
+    {
+      "name": "ACJ Montevideo — YMCA Uruguay",
+      "kind": "Funder",
+      "website": "https://www.acj.uy",
+      "linkedin": "https://uy.linkedin.com/company/asociaci-n-cristiana-de-j-venes",
+      "linkedinFirst": false,
+      "country": "Uruguay",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Youth",
+        "Health & physical activity",
+        "Mental health & wellbeing",
+        "Social inclusion"
+      ],
+      "sports": "Multi-sport (basketball, volleyball heritage)",
+      "geography": "Uruguay (Montevideo)",
+      "amounts": "Runs own social & sport programmes; partnership budgets",
+      "orgTypes": "Community & institutional partners",
+      "gender": "All",
+      "audience": "Youth & vulnerable communities"
+    },
+    {
+      "name": "Adidas Foundation",
+      "kind": "Funder",
+      "website": "https://www.adidasfoundation.org",
+      "linkedin": "https://www.linkedin.com/company/adidas-foundation/",
+      "linkedinFirst": true,
+      "country": "Germany",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Youth",
+        "Women & girls",
+        "Gender equality",
+        "Refugees & displacement"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global (programme-specific focus countries)",
+      "amounts": "Varies by programme",
+      "orgTypes": "Non-profits and INGOs, often applying jointly with a local sport-for-development organisation",
+      "gender": "All",
+      "audience": "Underserved communities, youth"
+    },
+    {
+      "name": "AFD — Sport & Development (France)",
+      "kind": "Funder",
+      "website": "https://www.afd.fr",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Youth"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Africa focus + French-speaking countries",
+      "amounts": "Project financing, often large-scale",
+      "orgTypes": "NGOs, public entities, federations",
+      "gender": "All",
+      "audience": "Youth, esp. in Africa (legacy of Paris 2024)"
+    },
+    {
+      "name": "Africa Foundation",
+      "kind": "Funder",
+      "website": "https://www.africafoundation.org.za",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "South Africa",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Youth",
+        "Education & employability",
+        "Health & physical activity",
+        "Climate & environment"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "Southern & East Africa",
+      "amounts": "Community project funding",
+      "orgTypes": "Community structures near partner conservation areas",
+      "gender": "All",
+      "audience": "Rural communities (education, health, enterprise)"
+    },
+    {
+      "name": "Agenda del Mar",
+      "kind": "Resource",
+      "website": "https://agendadelmar.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Colombia",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Mental health & wellbeing",
+        "Education & employability",
+        "Climate & environment"
+      ],
+      "sports": "Diving, water sports",
+      "geography": "Colombia (Medellín, Bogotá)",
+      "amounts": "No grants — environmental education & community platform",
+      "orgTypes": "Community initiatives, corporate sponsors (e.g. Grupo Sura)",
+      "gender": "All",
+      "audience": "Divers, coastal communities, environmental educators"
+    },
+    {
+      "name": "Agitos Foundation / IPC",
+      "kind": "Funder",
+      "website": "https://www.paralympic.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Germany",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Para sport & disability",
+        "Social inclusion"
+      ],
+      "sports": "Para sports",
+      "geography": "Global",
+      "amounts": "Grant Support Programme (historically ~€10k–50k)",
+      "orgTypes": "NPCs, para sport federations, NGOs",
+      "gender": "All",
+      "audience": "People with disabilities"
+    },
+    {
+      "name": "Altus Sport",
+      "kind": "Funder",
+      "website": "https://www.altussport.co.za",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "South Africa (Pretoria/Tshwane)",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Youth",
+        "Women & girls"
+      ],
+      "sports": "Multi-sport (incl. surfing — open to new codes)",
+      "geography": "South Africa (Tshwane & Soweto townships, rural communities)",
+      "amounts": "Community-level programme funding & in-kind; Laureus-supported",
+      "orgTypes": "Community-based organisations, schools, youth groups",
+      "gender": "All",
+      "audience": "Township & rural youth; youth sport leaders ('Life's a Ball')"
+    },
+    {
+      "name": "ASICS Foundation",
+      "kind": "Funder",
+      "website": "https://corp.asics.com/en/asicsfoundation",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Japan (Kobe)",
+      "regions": [
+        "Asia"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Women & girls",
+        "Para sport & disability"
+      ],
+      "sports": "All sport & physical activity ('Sound Mind in a Sound Body')",
+      "geography": "India, Vietnam, Indonesia, Cambodia, Japan (where ASICS operates — footprint may expand)",
+      "amounts": "Up to JPY 5M/year (~USD 33k) for up to 3 years",
+      "orgTypes": "Non-profits of any legal form; non-political, non-religious, non-commercial",
+      "gender": "Mixed with gender component",
+      "audience": "Economically & socially disadvantaged youth, people with disabilities, women"
+    },
+    {
+      "name": "Asociación Deporte, Cultura y Desarrollo",
+      "kind": "Funder",
+      "website": "https://deporteydesarrollo.org",
+      "linkedin": "https://es.linkedin.com/company/deporte-y-desarrollo",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Europe"
+      ],
+      "focus": [],
+      "sports": "Multi-sport",
+      "geography": "Spain + Africa & Ibero-America (Kenya, Côte d'Ivoire, Ecuador, Peru, Colombia...)",
+      "amounts": "Project-based cooperation budgets",
+      "orgTypes": "Local partner NGOs",
+      "gender": "All",
+      "audience": "Communities via sport & culture cooperation projects"
+    },
+    {
+      "name": "Australia DFAT — Team Up / Pacific-Australia Sport for Development (PS4D)",
+      "kind": "Funder",
+      "website": "https://teamup.gov.au",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Australia",
+      "regions": [
+        "Oceania"
+      ],
+      "focus": [
+        "Women & girls",
+        "Gender equality",
+        "Para sport & disability",
+        "Social inclusion",
+        "Youth"
+      ],
+      "sports": "Multi-sport incl. Olympic and Paralympic sports",
+      "geography": "Pacific (Fiji, Nauru, PNG, Samoa, Tonga, Solomon Islands, Vanuatu)",
+      "amounts": "Team Up about AUD 6M a year; Play for Equity Fund small grants (co-funded by the IOC)",
+      "orgTypes": "Australian national sport organisations with Pacific partners; community initiatives for Play for Equity",
+      "gender": "Mixed with gender component",
+      "audience": "Women, young people and people with disability in the Pacific"
+    },
+    {
+      "name": "Barça Foundation",
+      "kind": "Funder",
+      "website": "https://fundacio.fcbarcelona.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Latin America",
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Refugees & displacement",
+        "Youth",
+        "Social inclusion",
+        "Health & physical activity"
+      ],
+      "sports": "Football, multi-sport",
+      "geography": "Spain + global",
+      "amounts": "Programme partnerships",
+      "orgTypes": "NGOs, institutions",
+      "gender": "All",
+      "audience": "Vulnerable children (refugees, health, inclusion)"
+    },
+    {
+      "name": "Best Buddies Colombia",
+      "kind": "Funder",
+      "website": "https://www.bestbuddies.org.co",
+      "linkedin": "https://co.linkedin.com/company/bestbuddiescol",
+      "linkedinFirst": false,
+      "country": "Colombia",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Mental health & wellbeing",
+        "Para sport & disability"
+      ],
+      "sports": "Sport as a vehicle (unified activities)",
+      "geography": "Colombia (Bogotá)",
+      "amounts": "Implements inclusion programmes (donor/corporate funded)",
+      "orgTypes": "Corporate allies, institutions",
+      "gender": "All",
+      "audience": "People with intellectual & developmental disabilities"
+    },
+    {
+      "name": "Beyond Sport",
+      "kind": "Funder",
+      "website": "https://www.beyondsport.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Mental health & wellbeing",
+        "Health & physical activity",
+        "Climate & environment"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global",
+      "amounts": "Awards + targeted funds (often USD 5k–50k)",
+      "orgTypes": "Non-profits, community groups",
+      "gender": "All",
+      "audience": "Varies by fund (mental health, racial equity, climate...)"
+    },
+    {
+      "name": "Bloomberg Philanthropies — Initiative to Prevent Drowning",
+      "kind": "Funder",
+      "website": "https://www.bloomberg.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA (New York)",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Other"
+      ],
+      "focus": [
+        "Water safety",
+        "Youth",
+        "Health & physical activity",
+        "Education & employability"
+      ],
+      "sports": "Survival swimming and water safety",
+      "geography": "Bangladesh, Ghana, India, Uganda, Viet Nam, USA",
+      "amounts": "USD 104M committed since 2012, awarded through chosen partners",
+      "orgTypes": "Invited partners and governments (no open call)",
+      "gender": "All",
+      "audience": "Children in high-drowning-risk communities"
+    },
+    {
+      "name": "BMZ — German Federal Ministry for Economic Cooperation (Sport for Development)",
+      "kind": "Funder",
+      "website": "https://www.bmz.de/en/issues/sport",
+      "linkedin": "https://www.linkedin.com/company/bmz-bund",
+      "linkedinFirst": false,
+      "country": "Germany (Bonn/Berlin)",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Asia"
+      ],
+      "focus": [
+        "Youth",
+        "Women & girls",
+        "Refugees & displacement",
+        "Social inclusion",
+        "Para sport & disability"
+      ],
+      "sports": "Multi-sport (athletics, basketball, football-led programmes)",
+      "geography": "40+ partner countries — Uganda, Senegal, Kenya, Colombia, Jordan, northern Iraq and more",
+      "amounts": "~€80M for S4D over 2013–2022; flows through GIZ programmes & cooperation agreements, not open grants",
+      "orgTypes": "Governments, GIZ implementing partners, NGOs, sport federations & universities",
+      "gender": "All",
+      "audience": "Children & youth — girls & young women prioritised; displaced communities; people with disabilities"
+    },
+    {
+      "name": "CAF — Development Bank of Latin America",
+      "kind": "Funder",
+      "website": "https://www.caf.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Venezuela (Caracas)",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Youth"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Latin America & Caribbean",
+      "amounts": "Programme financing & partnerships (multilateral bank)",
+      "orgTypes": "Public entities, NGOs via partnerships",
+      "gender": "All (gender equality component)",
+      "audience": "Low-income children & communities"
+    },
+    {
+      "name": "CARE International",
+      "kind": "Funder",
+      "website": "https://www.care-international.org",
+      "linkedin": "https://www.linkedin.com/company/care-international",
+      "linkedinFirst": false,
+      "country": "Switzerland (Geneva secretariat)",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Women & girls",
+        "Refugees & displacement",
+        "Youth",
+        "Social inclusion",
+        "Mental health & wellbeing",
+        "Education & employability",
+        "Climate & environment"
+      ],
+      "sports": "Sport as a vehicle (not a sport funder)",
+      "geography": "121 countries; 1,467 programmes",
+      "amounts": "Implements donor-funded programmes; sub-grants flow via country offices & consortia rather than open calls",
+      "orgTypes": "Local partner organisations, consortium members, institutional donors",
+      "gender": "Mixed with gender component",
+      "audience": "Women & girls at the centre; crisis-affected and poor communities (58.7M people reached in FY2025)"
+    },
+    {
+      "name": "Coalition for Sustainable Development through Sport",
+      "kind": "Funder",
+      "website": "https://coalition-sport.org",
+      "linkedin": "https://www.linkedin.com/company/coalition-sport",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Climate & environment"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global",
+      "amounts": "Channels public development bank investment into sport",
+      "orgTypes": "Public development banks + project pipelines",
+      "gender": "All",
+      "audience": "Sport-for-development ecosystems"
+    },
+    {
+      "name": "Comic Relief",
+      "kind": "Funder",
+      "website": "https://www.comicrelief.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Mental health & wellbeing"
+      ],
+      "sports": "Multi-sport",
+      "geography": "UK + international",
+      "amounts": "Typically £50k–500k depending on call",
+      "orgTypes": "Registered charities, NGOs",
+      "gender": "All",
+      "audience": "Varies by funding call"
+    },
+    {
+      "name": "Common Goal",
+      "kind": "Funder",
+      "website": "https://www.common-goal.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Germany",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Youth"
+      ],
+      "sports": "Football",
+      "geography": "Global",
+      "amounts": "Distributes 1% player/coach pledges to vetted organisations",
+      "orgTypes": "Football-for-good NGOs (network members)",
+      "gender": "All",
+      "audience": "Youth via football"
+    },
+    {
+      "name": "Commonwealth Sport Foundation — Game Changers",
+      "kind": "Funder",
+      "website": "https://www.commonwealthsport.com/community/game-changers",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Latin America",
+        "Oceania"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Youth",
+        "Gender equality"
+      ],
+      "sports": "All",
+      "geography": "Commonwealth countries and territories",
+      "amounts": "Not published",
+      "orgTypes": "Commonwealth Games Associations only",
+      "gender": "All",
+      "audience": "Communities across the Commonwealth"
+    },
+    {
+      "name": "Cross Cultures (Open Fun Football Schools)",
+      "kind": "Funder",
+      "website": "https://ccpa.eu",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Denmark (Copenhagen)",
+      "regions": [
+        "Asia",
+        "Europe"
+      ],
+      "focus": [
+        "Peace & social cohesion",
+        "Youth"
+      ],
+      "sports": "Community football",
+      "geography": "Europe & neighbouring regions (Balkans, Caucasus, MENA)",
+      "amounts": "Training, curricula & in-kind support to host clubs and schools",
+      "orgTypes": "Local clubs, schools & NGOs hosting Open Fun Football Schools",
+      "gender": "All",
+      "audience": "Children — reconciliation, tolerance, social cohesion"
+    },
+    {
+      "name": "Décathlon Foundation",
+      "kind": "Funder",
+      "website": "https://foundation.decathlon.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Social inclusion"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global (countries with Decathlon presence)",
+      "amounts": "Typically €5k–50k",
+      "orgTypes": "Non-profits, sponsored by a Decathlon employee",
+      "gender": "All",
+      "audience": "People in vulnerable situations"
+    },
+    {
+      "name": "Draper Richards Kaplan Foundation",
+      "kind": "Funder",
+      "website": "https://www.drkfoundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA",
+      "regions": [
+        "Latin America",
+        "Africa",
+        "Global"
+      ],
+      "focus": [
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "Global",
+      "amounts": "USD 300k over 3 years",
+      "orgTypes": "Early-stage non-profits & social enterprises (3+ yrs, full-time leadership)",
+      "gender": "All",
+      "audience": "Varies — health, human rights, education"
+    },
+    {
+      "name": "ENAS — European Network of Academic Sports Services",
+      "kind": "Funder",
+      "website": "https://www.enas-sport.net",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Health & physical activity",
+        "Youth"
+      ],
+      "sports": "University / multi-sport",
+      "geography": "Europe",
+      "amounts": "Network membership, awards & Erasmus+ project consortia",
+      "orgTypes": "University sport services & higher-education bodies",
+      "gender": "All",
+      "audience": "Students & university sport staff"
+    },
+    {
+      "name": "EOCA — European Outdoor Conservation Association",
+      "kind": "Funder",
+      "website": "https://www.outdoorconservation.eu",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Europe",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Climate & environment",
+        "Health & physical activity"
+      ],
+      "sports": "Outdoor activities incl. paddling",
+      "geography": "Worldwide except the US and Canada",
+      "amounts": "Up to EUR 30,000 over up to two years",
+      "orgTypes": "Non-profits worldwide, except organisations based in the US or Canada",
+      "gender": "All",
+      "audience": "Habitats and communities used by outdoor enthusiasts"
+    },
+    {
+      "name": "Erasmus+ Sport (EU)",
+      "kind": "Funder",
+      "website": "https://erasmus-plus.ec.europa.eu",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Belgium (EU)",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Social inclusion"
+      ],
+      "sports": "Multi-sport",
+      "geography": "EU + programme countries (CH via partners)",
+      "amounts": "€30k–400k (partnerships)",
+      "orgTypes": "Public bodies, clubs, NGOs, universities (consortia)",
+      "gender": "All",
+      "audience": "Grassroots sport, coaches, integrity, inclusion"
+    },
+    {
+      "name": "FDI — Fundación para el Desarrollo y la Innovación",
+      "kind": "Resource",
+      "website": "https://www.fdiformacion.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [],
+      "sports": "None (industrial training)",
+      "geography": "Valencia region, Spain",
+      "amounts": "Training courses, not grants",
+      "orgTypes": "Industrial-sector trainees",
+      "gender": "All",
+      "audience": "Valencian industrial workforce"
+    },
+    {
+      "name": "FIFA Foundation",
+      "kind": "Funder",
+      "website": "https://www.fifa.com/social-impact/fifa-foundation",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "sports": "Football",
+      "geography": "Global",
+      "amounts": "Community Programme grants (typically USD 25k–100k)",
+      "orgTypes": "Registered NGOs using football",
+      "gender": "All",
+      "audience": "Children & youth, disadvantaged communities"
+    },
+    {
+      "name": "FIFA Global Citizen Education Fund",
+      "kind": "Funder",
+      "website": "https://www.globalcitizen.org/en/projects/fifa-global-citizen-education-fund/",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA / Switzerland",
+      "regions": [
+        "Latin America",
+        "Africa",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Football",
+      "geography": "Global South focus",
+      "amounts": "USD 50k–250k",
+      "orgTypes": "Non-profits using football-based methodologies",
+      "gender": "All",
+      "audience": "Children & youth — education access"
+    },
+    {
+      "name": "Finance in Common (FiCS)",
+      "kind": "Funder",
+      "website": "https://financeincommon.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [],
+      "sports": "Multi-sport",
+      "geography": "Global",
+      "amounts": "Development-bank scale financing",
+      "orgTypes": "Public development banks, governments, large NGOs/consortia",
+      "gender": "All",
+      "audience": "SDG-aligned sport investment"
+    },
+    {
+      "name": "Fondation Botnar",
+      "kind": "Funder",
+      "website": "https://www.fondationbotnar.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Mental health & wellbeing",
+        "Youth"
+      ],
+      "sports": "Sport & physical activity as a vehicle",
+      "geography": "Global (secondary cities focus)",
+      "amounts": "Large multi-year grants (CHF 500k+)",
+      "orgTypes": "NGOs, research institutions, consortia",
+      "gender": "All",
+      "audience": "Young people in intermediary cities"
+    },
+    {
+      "name": "Fondation de France — Allez les filles !",
+      "kind": "Funder",
+      "website": "https://www.fondationdefrance.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Women & girls",
+        "Health & physical activity"
+      ],
+      "sports": "Multi-sport",
+      "geography": "France",
+      "amounts": "Typically €5k–30k",
+      "orgTypes": "Associations (non-profits)",
+      "gender": "Girls & young women",
+      "audience": "Girls 12–25 in priority urban/rural areas"
+    },
+    {
+      "name": "Fondation Lausanne Capitale Olympique (City of Lausanne & Canton of Vaud)",
+      "kind": "Funder",
+      "website": "https://www.vd.ch/actualites/communiques-de-presse-de-letat-de-vaud/detail/communique/une-nouvelle-structure-pour-promouvoir-lausanne-capitale-olympique-1656054593",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland (Lausanne)",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Health & physical activity"
+      ],
+      "sports": "All (international federations)",
+      "geography": "Canton of Vaud",
+      "amounts": "Case by case",
+      "orgTypes": "International federations and event organisers based in Vaud",
+      "gender": "All",
+      "audience": "International sports federations and events"
+    },
+    {
+      "name": "Fondation Soli",
+      "kind": "Funder",
+      "website": "https://www.fundraiso.ch/en/organisations/fondation-soli",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland (Givisiez, Fribourg)",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Youth",
+        "Health & physical activity",
+        "Education & employability"
+      ],
+      "sports": "Sport as a vehicle; sporting resources",
+      "geography": "Peru, Ecuador, Bolivia, Colombia, Venezuela",
+      "amounts": "Not published",
+      "orgTypes": "Not published; contact the foundation",
+      "gender": "All",
+      "audience": "Vulnerable young people, sick and elderly people"
+    },
+    {
+      "name": "Fondation Sport-Up",
+      "kind": "Funder",
+      "website": "https://www.fundraiso.com/en/organisations/fondation-sport-up",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland (Le Mont-sur-Lausanne, Vaud)",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Para sport & disability",
+        "Social inclusion",
+        "Health & physical activity",
+        "Youth"
+      ],
+      "sports": "Inclusive and mixed sport",
+      "geography": "Switzerland (Vaud)",
+      "amounts": "Grants to organisations; amounts not published",
+      "orgTypes": "Organisations pursuing inclusive sport, schools, sports associations",
+      "gender": "All",
+      "audience": "Children, young people and adults with and without disabilities"
+    },
+    {
+      "name": "Fondation Wavestone",
+      "kind": "Funder",
+      "website": "https://www.fondation-wavestone.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Africa",
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "France + international (many Africa projects)",
+      "amounts": "Small project grants",
+      "orgTypes": "Associations / non-profits",
+      "gender": "All",
+      "audience": "Disadvantaged children in poverty or extreme deprivation"
+    },
+    {
+      "name": "Fonds de solidarité — Ville de Genève (DGVS)",
+      "kind": "Funder",
+      "website": "https://www.geneve.ch/demarches/demande-subvention-fonds-solidarite-ville-geneve",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland (Geneva)",
+      "regions": [
+        "Africa",
+        "Latin America"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion"
+      ],
+      "sports": "Sport as a vehicle (general international-solidarity fund)",
+      "geography": "Developing countries, via Geneva-based organisations with local partners",
+      "amounts": "Subsidy ≤40% of project budget; DGVS pre-advises requests under CHF 100k, a consultative commission above",
+      "orgTypes": "Non-profit legal entities — 2026 rule: Geneva-based associations only; also City services & Geneva training institutions",
+      "gender": "All",
+      "audience": "Communities in the Global South via Geneva NGO + local partner pairs"
+    },
+    {
+      "name": "Foundation for Global Sports Development",
+      "kind": "Funder",
+      "website": "https://globalsportsdevelopment.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA (California)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "sports": "Any sport",
+      "geography": "USA and worldwide",
+      "amounts": "Mostly USD 5,000–25,000 (up to about USD 150,000); about USD 1.2M a year",
+      "orgTypes": "US 501(c)(3) youth sport organisations; international organisations using sport against social injustice; international federations",
+      "gender": "All",
+      "audience": "Vulnerable young people"
+    },
+    {
+      "name": "Fundación ACS",
+      "kind": "Funder",
+      "website": "https://www.fundacionacs.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Para sport & disability",
+        "Social inclusion"
+      ],
+      "sports": "Adapted / para sport",
+      "geography": "Spain (some international)",
+      "amounts": "Sponsorships & collaborations",
+      "orgTypes": "Institutions, federations, non-profits",
+      "gender": "All",
+      "audience": "People with disabilities; culture & heritage"
+    },
+    {
+      "name": "Fundación Bahía",
+      "kind": "Funder",
+      "website": "https://www.fundacionbahia.ngo",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Colombia",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Climate & environment"
+      ],
+      "sports": "Water sports as a vehicle",
+      "geography": "Cartagena, Colombia",
+      "amounts": "Implements own programmes (donor-funded)",
+      "orgTypes": "Community partners in Cartagena Bay",
+      "gender": "All",
+      "audience": "Eco-dependent island & coastal communities"
+    },
+    {
+      "name": "Fundación Lealtad",
+      "kind": "Resource",
+      "website": "https://fundacionlealtad.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Social inclusion"
+      ],
+      "sports": "None (NGO accreditation)",
+      "geography": "Spain",
+      "amounts": "No funding — transparency accreditation ('Sello Dona con Confianza')",
+      "orgTypes": "Spanish NGOs seeking accreditation",
+      "gender": "All",
+      "audience": "Donors & NGOs"
+    },
+    {
+      "name": "Fundación Mustakis",
+      "kind": "Funder",
+      "website": "https://www.fundacionmustakis.org",
+      "linkedin": "https://www.linkedin.com/company/fundacionmustakis/",
+      "linkedinFirst": false,
+      "country": "Chile",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Circus, body & movement programmes",
+      "geography": "Chile",
+      "amounts": "Grants & strategic partnerships for youth development",
+      "orgTypes": "Non-profits, social innovators, educators",
+      "gender": "All",
+      "audience": "Children & young people (integral development)"
+    },
+    {
+      "name": "Fundación Pincharrata Universitaria del Deporte (FPU)",
+      "kind": "Funder",
+      "website": "https://fpudeporte.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Argentina",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Multi-sport (sport education)",
+      "geography": "Argentina (La Plata)",
+      "amounts": "Scholarships (becas) for sport studies",
+      "orgTypes": "Individual students; academic partnerships",
+      "gender": "All",
+      "audience": "Students of sport management, coaching & applied sciences"
+    },
+    {
+      "name": "Fundación Prosegur",
+      "kind": "Funder",
+      "website": "https://www.fundacionprosegur.com",
+      "linkedin": "https://www.linkedin.com/company/prosegur",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Latin America",
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Para sport & disability",
+        "Education & employability"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "Spain + 14 countries (strong in Latin America)",
+      "amounts": "Programme partnerships (Piecitos Colorados schools, scholarships)",
+      "orgTypes": "Schools, NGOs, partner foundations",
+      "gender": "All",
+      "audience": "Children in vulnerable communities; people with intellectual disabilities"
+    },
+    {
+      "name": "Fundación Rafa Nadal",
+      "kind": "Funder",
+      "website": "https://www.fundacionrafanadal.org",
+      "linkedin": "https://es.linkedin.com/company/fundacion-rafa-nadal",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Asia",
+        "Europe"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Mental health & wellbeing",
+        "Para sport & disability",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Tennis, multi-sport",
+      "geography": "Spain + India",
+      "amounts": "Operates own centres & programmes; selective alliances",
+      "orgTypes": "Partner NGOs & institutions",
+      "gender": "All (girls' talent focus)",
+      "audience": "Socially vulnerable children & teens; youth with intellectual disabilities"
+    },
+    {
+      "name": "Fundación Xcalibur",
+      "kind": "Funder",
+      "website": "https://fundacionxcalibur.org",
+      "linkedin": "https://www.linkedin.com/company/fundacionxcalibur",
+      "linkedinFirst": false,
+      "country": "Spain",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Europe"
+      ],
+      "focus": [
+        "Women & girls",
+        "Youth",
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "sports": "Football, basketball, multi-sport",
+      "geography": "Spain, Uganda, DR Congo, Ghana, Colombia",
+      "amounts": "Operates & co-funds own social sports schools and programmes",
+      "orgTypes": "Local partners, schools, NGOs (partnership model)",
+      "gender": "All (women's empowerment line)",
+      "audience": "Vulnerable children, youth & women"
+    },
+    {
+      "name": "FundLife International",
+      "kind": "Funder",
+      "website": "https://www.fundlife.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Philippines (Tacloban)",
+      "regions": [
+        "Asia",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Women & girls",
+        "Gender equality",
+        "Education & employability"
+      ],
+      "sports": "Football-led, multi-activity",
+      "geography": "Philippines; connected to the global S4D ecosystem",
+      "amounts": "Donor/foundation-funded projects (incl. IOC Sport & Active Society grants)",
+      "orgTypes": "Schools, NGOs & international donors",
+      "gender": "Mixed with gender component",
+      "audience": "Children & youth — education, gender equality, resilience"
+    },
+    {
+      "name": "German Federal Foreign Office — International Sports Promotion (ISF)",
+      "kind": "Funder",
+      "website": "https://www.auswaertiges-amt.de",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Germany (Berlin)",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Latin America",
+        "Oceania"
+      ],
+      "focus": [
+        "Health & physical activity",
+        "Gender equality",
+        "Para sport & disability",
+        "Youth"
+      ],
+      "sports": "All sports",
+      "geography": "Developing countries (OECD DAC list); 140+ countries since 1961",
+      "amounts": "Short- and long-term projects; amounts not published",
+      "orgTypes": "Partner-country sport organisations; application route to confirm",
+      "gender": "All",
+      "audience": "Grassroots sport structures and local coaches"
+    },
+    {
+      "name": "GIZ Sport for Development (S4D)",
+      "kind": "Funder",
+      "website": "https://www.giz.de",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Germany",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Asia"
+      ],
+      "focus": [
+        "Youth"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Africa, Asia, Latin America",
+      "amounts": "Tenders & cooperation agreements",
+      "orgTypes": "NGOs, implementing partners",
+      "gender": "All",
+      "audience": "Youth in German development cooperation countries"
+    },
+    {
+      "name": "GLL Sport Foundation",
+      "kind": "Funder",
+      "website": "https://www.gllsportfoundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Youth"
+      ],
+      "sports": "Multi-sport",
+      "geography": "United Kingdom",
+      "amounts": "Athlete awards: training memberships + financial support",
+      "orgTypes": "Individual athletes (not organisations)",
+      "gender": "All",
+      "audience": "Talented young athletes, incl. para athletes"
+    },
+    {
+      "name": "Global Sport Impact Fund (GSIF) — Coalition for Sustainable Development through Sport",
+      "kind": "Funder",
+      "website": "https://gsif.coalition-sport.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Global",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Any sport used for development",
+      "geography": "Global",
+      "amounts": "EUR 500,000–5 million per project (investment, not a grant)",
+      "orgTypes": "Public authorities, NGOs, sport federations and Olympic committees, sport organisations, social enterprises",
+      "gender": "All",
+      "audience": "Sport-for-development projects that combine social impact with financial sustainability"
+    },
+    {
+      "name": "Global Sustainable Sport",
+      "kind": "Resource",
+      "website": "https://www.globalsustainablesport.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Global (online)",
+      "regions": [
+        "Africa",
+        "Global"
+      ],
+      "focus": [
+        "Climate & environment"
+      ],
+      "sports": "All — sustainability research & publishing",
+      "geography": "Global; assessments delivered from international federations to African grassroots",
+      "amounts": "No direct grants — frameworks, assessments, education & campaigns",
+      "orgTypes": "Sports organisations seeking sustainability alignment",
+      "gender": "All",
+      "audience": "Federations, clubs, events, foundations"
+    },
+    {
+      "name": "GlobalGiving",
+      "kind": "Resource",
+      "website": "https://www.globalgiving.org",
+      "linkedin": "https://www.linkedin.com/company/globalgiving",
+      "linkedinFirst": false,
+      "country": "USA (Washington DC)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Social inclusion"
+      ],
+      "sports": "All",
+      "geography": "175+ countries",
+      "amounts": "Crowdfunding: platform keeps 5–12% plus 3% processing",
+      "orgTypes": "Registered non-profits anywhere (about half of partners are outside the US)",
+      "gender": "All",
+      "audience": "Online and diaspora supporters of grassroots projects"
+    },
+    {
+      "name": "Homeless World Cup Foundation",
+      "kind": "Funder",
+      "website": "https://www.homelessworldcup.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Global"
+      ],
+      "focus": [],
+      "sports": "Street football",
+      "geography": "Global (national partners)",
+      "amounts": "Network support rather than open grants",
+      "orgTypes": "National street football partners",
+      "gender": "All",
+      "audience": "People experiencing homelessness"
+    },
+    {
+      "name": "Impact 2024 / Paris 2024 legacy (ANS)",
+      "kind": "Funder",
+      "website": "https://www.agencedusport.fr",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Health & physical activity"
+      ],
+      "sports": "Multi-sport",
+      "geography": "France + some international",
+      "amounts": "€10k–100k+ per project",
+      "orgTypes": "Associations, clubs, local authorities",
+      "gender": "All",
+      "audience": "Priority neighbourhoods, inclusion, health"
+    },
+    {
+      "name": "Inter-American Development Bank (IDB)",
+      "kind": "Funder",
+      "website": "https://www.iadb.org",
+      "linkedin": "https://www.linkedin.com/company/inter-american-development-bank",
+      "linkedinFirst": false,
+      "country": "USA (Washington D.C.)",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Youth",
+        "Mental health & wellbeing",
+        "Women & girls",
+        "Social inclusion",
+        "Education & employability",
+        "Health & physical activity",
+        "Peace & social cohesion",
+        "Climate & environment"
+      ],
+      "sports": "Multi-sport (football-led S4D alliances)",
+      "geography": "Latin America & the Caribbean",
+      "amounts": "Large multi-country project finance via alliances — often USD 100k+ per project",
+      "orgTypes": "Governments, club foundations, NGOs & private sector in consortia",
+      "gender": "All",
+      "audience": "Youth & communities — violence prevention, education, health, girls' empowerment"
+    },
+    {
+      "name": "International Olympafrica Foundation (ANOCA)",
+      "kind": "Resource",
+      "website": "https://sportencommun.org/en/?p=12166",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Africa (under ANOCA)",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Gender equality",
+        "Education & employability"
+      ],
+      "sports": "Multi-sport (football, basketball, volleyball, athletics, baseball5)",
+      "geography": "40+ centres in about 35 African countries",
+      "amounts": "In-kind and programme support",
+      "orgTypes": "African NOCs; international federations through partnership agreements (FIBA, FIVB, World Athletics, WBSC)",
+      "gender": "Mixed with gender component",
+      "audience": "Young people around Olympafrica community sport centres"
+    },
+    {
+      "name": "ISCA — Int. Sport and Culture Association",
+      "kind": "Funder",
+      "website": "https://www.isca.org",
+      "linkedin": "https://www.linkedin.com/company/international-sport-and-culture-association",
+      "linkedinFirst": false,
+      "country": "Denmark (Copenhagen)",
+      "regions": [
+        "Africa",
+        "Europe",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Health & physical activity",
+        "Youth",
+        "Social inclusion"
+      ],
+      "sports": "Grassroots sport, Sport for All, physical activity",
+      "geography": "Global; strong in Europe with projects reaching Africa & LatAm",
+      "amounts": "Project grants & capacity-building, mainly EU-funded — tens of thousands per project or more",
+      "orgTypes": "Members: clubs, NGOs, municipalities, federations (287 members, 89 countries)",
+      "gender": "All",
+      "audience": "Grassroots sport & physical activity organisations"
+    },
+    {
+      "name": "ITTF Foundation",
+      "kind": "Funder",
+      "website": "https://ittffoundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Germany",
+      "regions": [
+        "Global"
+      ],
+      "focus": [],
+      "sports": "Table tennis",
+      "geography": "Global",
+      "amounts": "Dream Building Fund (~€10k–25k)",
+      "orgTypes": "NGOs, community organisations",
+      "gender": "All",
+      "audience": "Communities using table tennis for social change"
+    },
+    {
+      "name": "Japan — Grant Assistance for Cultural Grassroots Projects (MOFA)",
+      "kind": "Funder",
+      "website": "https://www.mofa.go.jp/policy/oda/category/cultural/index.html",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Japan (via embassies)",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Latin America",
+        "Oceania"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Health & physical activity",
+        "Education & employability"
+      ],
+      "sports": "Any sport (equipment and facilities)",
+      "geography": "Developing countries with a Japanese embassy",
+      "amounts": "Set by each embassy; not published centrally",
+      "orgTypes": "Non-profit organisations in eligible developing countries",
+      "gender": "All",
+      "audience": "Sports organisations and communities in developing countries"
+    },
+    {
+      "name": "Japan — Sport for Tomorrow (SFT Action Plus)",
+      "kind": "Funder",
+      "website": "https://www.sport4tomorrow.jpnsport.go.jp",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Japan",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability",
+        "Para sport & disability"
+      ],
+      "sports": "All",
+      "geography": "Global, focus on developing countries",
+      "amounts": "Up to JPY 3 million (type B, 2025 call)",
+      "orgTypes": "Members of the Sport for Tomorrow Consortium (Japanese organisations), applying together",
+      "gender": "All",
+      "audience": "International sport exchange and cooperation projects"
+    },
+    {
+      "name": "Johan Cruyff Foundation",
+      "kind": "Funder",
+      "website": "https://www.cruyff-foundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Netherlands",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Para sport & disability"
+      ],
+      "sports": "Multi-sport (Cruyff Courts)",
+      "geography": "Netherlands + international",
+      "amounts": "Project grants + court infrastructure",
+      "orgTypes": "Non-profits, municipalities, schools",
+      "gender": "All",
+      "audience": "Children, incl. children with disabilities"
+    },
+    {
+      "name": "Lacoste Foundation",
+      "kind": "Funder",
+      "website": "https://corporate.lacoste.com/lacoste-foundation/",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "sports": "Tennis, golf, multi-sport",
+      "geography": "France + international",
+      "amounts": "Project grants via partner associations",
+      "orgTypes": "Non-profits supporting vulnerable youth",
+      "gender": "All",
+      "audience": "Vulnerable young people 6–25"
+    },
+    {
+      "name": "Laureus Foundation Switzerland",
+      "kind": "Funder",
+      "website": "https://www.laureus.ch",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Youth",
+        "Women & girls",
+        "Social inclusion"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Switzerland",
+      "amounts": "Project-based",
+      "orgTypes": "Swiss non-profits, sport projects",
+      "gender": "All",
+      "audience": "Disadvantaged children & youth in Switzerland"
+    },
+    {
+      "name": "Laureus Sport for Good Foundation",
+      "kind": "Funder",
+      "website": "https://www.laureus.com/sport-for-good",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Women & girls",
+        "Education & employability",
+        "Health & physical activity",
+        "Peace & social cohesion"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global (national foundations in ~10 countries)",
+      "amounts": "Typically €50k–150k, often multi-year",
+      "orgTypes": "Registered NGOs, community organisations",
+      "gender": "All",
+      "audience": "Children & youth facing violence, discrimination, disadvantage"
+    },
+    {
+      "name": "lululemon Centre for Social Impact",
+      "kind": "Funder",
+      "website": "https://grants.lululemon.com/s/?language=en_US",
+      "linkedin": "https://www.linkedin.com/company/lululemon",
+      "linkedinFirst": false,
+      "country": "Canada",
+      "regions": [
+        "Europe",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Mental health & wellbeing",
+        "Social inclusion",
+        "Health & physical activity",
+        "Youth"
+      ],
+      "sports": "Movement & mindfulness (yoga, running, multi-activity)",
+      "geography": "26 countries incl. Switzerland, France, Germany, UK, USA, Mexico",
+      "amounts": "Community Wellbeing Grant: up to USD 50k (≤40% of operating budget)",
+      "orgTypes": "Registered non-profits/charities (or fiscally sponsored), community-led",
+      "gender": "All",
+      "audience": "Communities facing barriers to physical, mental & social wellbeing"
+    },
+    {
+      "name": "MIT Solve — StepForward Challenge",
+      "kind": "Funder",
+      "website": "https://solve.mit.edu",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA",
+      "regions": [
+        "Latin America",
+        "Africa",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "Global",
+      "amounts": "Up to USD 200k, annual challenge",
+      "orgTypes": "Non-profits, social enterprises",
+      "gender": "All",
+      "audience": "Youth 18–24 — skills & labour inclusion"
+    },
+    {
+      "name": "More than Sport Alliance (Switzerland)",
+      "kind": "Resource",
+      "website": "https://www.fundraiso.ch/en/organisations/more-than-sport-alliance-international-platform-on-sport-development",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Peace & social cohesion",
+        "Social inclusion",
+        "Climate & environment"
+      ],
+      "sports": "All — network",
+      "geography": "Switzerland and worldwide",
+      "amounts": "No funding: membership network",
+      "orgTypes": "Swiss-based sport for development and peace organisations",
+      "gender": "All",
+      "audience": "Sport-for-development organisations"
+    },
+    {
+      "name": "New Africa Fund",
+      "kind": "Funder",
+      "website": "https://www.newafricafund.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [],
+      "sports": "Sport as a vehicle",
+      "geography": "Africa",
+      "amounts": "Grants + technical support (AFI Program)",
+      "orgTypes": "Africa-based civil society organisations & social enterprises",
+      "gender": "All",
+      "audience": "Communities served by African CSOs with established results"
+    },
+    {
+      "name": "New Balance Foundation",
+      "kind": "Funder",
+      "website": "https://www.newbalancefoundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA (Boston)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Mental health & wellbeing",
+        "Social inclusion",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Multi-sport & physical activity",
+      "geography": "Global — strong North America base, international reach via Beyond Sport",
+      "amounts": "USD 150M+ granted since 1981; 'Futures in Motion' gives hyperlocal multi-year grants",
+      "orgTypes": "Legally registered, outcomes-driven, community-led youth sport organisations",
+      "gender": "All",
+      "audience": "Youth — physical & mental health, education, career readiness"
+    },
+    {
+      "name": "Nike — Community Impact / Made to Play",
+      "kind": "Funder",
+      "website": "https://www.nike.com/impact",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Women & girls"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Communities near Nike locations (US, EU hubs)",
+      "amounts": "Community Impact Fund grants (~USD 5k–20k)",
+      "orgTypes": "Local non-profits",
+      "gender": "All (strong girls' focus)",
+      "audience": "Kids, especially girls, getting active"
+    },
+    {
+      "name": "Norwegian Olympic and Paralympic Committee (NIF) — International development",
+      "kind": "Funder",
+      "website": "https://www.idrettsforbundet.no",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Norway (Oslo)",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Gender equality"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Southern Africa (e.g. Zambia, Malawi)",
+      "amounts": "Not published",
+      "orgTypes": "Partner organisations selected by NIF",
+      "gender": "All",
+      "audience": "Sport organisations and young sport leaders"
+    },
+    {
+      "name": "Olympic Refuge Foundation",
+      "kind": "Funder",
+      "website": "https://www.olympics.com/en/olympic-refuge-foundation/",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Refugees & displacement",
+        "Youth"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global (displacement contexts)",
+      "amounts": "Multi-year partnership programmes",
+      "orgTypes": "NGOs, UN partners, NOCs",
+      "gender": "All",
+      "audience": "Displaced young people & host communities"
+    },
+    {
+      "name": "Olympic Solidarity (IOC)",
+      "kind": "Funder",
+      "website": "https://olympics.com/ioc/olympic-solidarity",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Global"
+      ],
+      "focus": [],
+      "sports": "Olympic sports",
+      "geography": "Global",
+      "amounts": "Programme-based via NOCs",
+      "orgTypes": "National Olympic Committees only",
+      "gender": "All",
+      "audience": "Athletes, coaches, NOC structures"
+    },
+    {
+      "name": "Ons Jabeur Foundation",
+      "kind": "Funder",
+      "website": "https://www.fundraiso.ch/en/organisations/ons-jabeur-foundation",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland (Geneva)",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Para sport & disability",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Sport infrastructure and projects",
+      "geography": "Africa (whole continent) and Switzerland",
+      "amounts": "Project and individual funding; amounts not published",
+      "orgTypes": "Not published; contact the foundation",
+      "gender": "All",
+      "audience": "People of all backgrounds, incl. people with disabilities"
+    },
+    {
+      "name": "Opportunities for Youth (radar site)",
+      "kind": "Resource",
+      "website": "https://opportunitiesforyouth.org/?s=grant",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Global (online)",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Youth"
+      ],
+      "sports": "None — aggregator",
+      "geography": "Global",
+      "amounts": "No funding — publishes grants, fellowships & calls daily",
+      "orgTypes": "N/A (signposting platform)",
+      "gender": "All",
+      "audience": "Youth-focused NGOs & individuals seeking funding"
+    },
+    {
+      "name": "Panam Sports — Pan American Solidarity",
+      "kind": "Funder",
+      "website": "https://www.panamsports.org/en/programs/pan-american-solidarity/",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA (Miami)",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Women & girls"
+      ],
+      "sports": "Olympic sports",
+      "geography": "Americas (41 member nations)",
+      "amounts": "NOC Activities & Athlete Preparation programmes, 2025–2028 cycle",
+      "orgTypes": "National Olympic Committees only",
+      "gender": "All",
+      "audience": "Athletes and NOC structures across the Americas"
+    },
+    {
+      "name": "Patagonia — Environmental grants",
+      "kind": "Funder",
+      "website": "https://www.patagonia.com/how-we-fund/",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA (Ventura)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Climate & environment",
+        "Mental health & wellbeing"
+      ],
+      "sports": "None (environmental campaigns)",
+      "geography": "Countries where Patagonia operates",
+      "amounts": "Typically USD 5,000–20,000; varies by country programme",
+      "orgTypes": "Small grassroots environmental activist groups",
+      "gender": "All",
+      "audience": "Environmental campaigns, incl. rivers and freshwater"
+    },
+    {
+      "name": "Peace and Sport",
+      "kind": "Funder",
+      "website": "https://www.peace-sport.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Monaco",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Peace & social cohesion"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global",
+      "amounts": "Recognition, methodology & network support",
+      "orgTypes": "NGOs, champions, institutions",
+      "gender": "All",
+      "audience": "Communities in fragile/post-conflict contexts"
+    },
+    {
+      "name": "Peace of Mind Foundation",
+      "kind": "Funder",
+      "website": "https://peaceofmind-foundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Mental health & wellbeing",
+        "Youth",
+        "Health & physical activity",
+        "Peace & social cohesion"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "Latin America & crisis contexts",
+      "amounts": "USD 50k–150k, annual calls",
+      "orgTypes": "Non-profits",
+      "gender": "All",
+      "audience": "Children affected by violence or disasters"
+    },
+    {
+      "name": "Play for Nature (Biodiv'Sport)",
+      "kind": "Funder",
+      "website": "https://www.playfornature.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France (Auvergne)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Climate & environment"
+      ],
+      "sports": "Any sport linked to conservation",
+      "geography": "Five continents",
+      "amounts": "Up to EUR 5,000 for a first application; renewable or multi-year for strong projects",
+      "orgTypes": "Conservation organisations (3+ years old), alone or with a sport organisation",
+      "gender": "All",
+      "audience": "Threatened species and local communities"
+    },
+    {
+      "name": "PLAY International",
+      "kind": "Funder",
+      "website": "https://www.play-international.org/en",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Multi-sport (Playdagogie method)",
+      "geography": "France, Africa (Senegal, Burundi...), Balkans",
+      "amounts": "Consortium & partnership budgets rather than open grants",
+      "orgTypes": "NGOs, schools, institutions",
+      "gender": "All",
+      "audience": "Children & communities via socio-sport education"
+    },
+    {
+      "name": "Postcode Lottery Group",
+      "kind": "Funder",
+      "website": "https://www.postcodeloterij.nl",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Netherlands (Amsterdam)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Social inclusion",
+        "Youth",
+        "Refugees & displacement"
+      ],
+      "sports": "Any (charity beneficiaries)",
+      "geography": "Lotteries in the Netherlands, Norway, Sweden, UK, Germany and others",
+      "amounts": "Large, unrestricted multi-year funding",
+      "orgTypes": "Invited beneficiary charities (no open call)",
+      "gender": "All",
+      "audience": "Charities working for a healthier, fairer, greener world"
+    },
+    {
+      "name": "Power of Sports Foundation",
+      "kind": "Funder",
+      "website": "https://www.thepowerofsports.com/grants",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA",
+      "regions": [
+        "Other"
+      ],
+      "focus": [
+        "Mental health & wellbeing",
+        "Women & girls",
+        "Youth",
+        "Social inclusion",
+        "Gender equality",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Any sport used as a tool for impact",
+      "geography": "United States",
+      "amounts": "Programme grants up to USD 25k (request ≤50% of annual operating budget)",
+      "orgTypes": "US 501(c)(3) non-profits or fiscally sponsored organisations; one application per org",
+      "gender": "All",
+      "audience": "Communities served through sport — mental health, education, gender equity, access"
+    },
+    {
+      "name": "Pro Sport Development",
+      "kind": "Funder",
+      "website": "https://prosportdev.in",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "India (New Delhi)",
+      "regions": [
+        "Asia",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Women & girls",
+        "Gender equality",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Multi-sport, SDG-framed",
+      "geography": "India & broader Asia; global influence via case studies",
+      "amounts": "Programme budgets funded by donors; joint-project resources for partners",
+      "orgTypes": "NGOs, educational institutions & donors",
+      "gender": "Mixed with gender component",
+      "audience": "Children & youth — health, education, gender equality"
+    },
+    {
+      "name": "Qatar Fund for Development (QFFD)",
+      "kind": "Funder",
+      "website": "https://qatarfund.org.qa",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Qatar (Doha)",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Peace & social cohesion",
+        "Education & employability"
+      ],
+      "sports": "Sport integrated into wider development programmes case-by-case",
+      "geography": "Middle East & North Africa (Arabic-speaking countries), plus global development portfolio",
+      "amounts": "Finances broader development projects; sport components negotiated within them",
+      "orgTypes": "Governments & NGOs in MENA",
+      "gender": "All",
+      "audience": "Development, education & peace programmes"
+    },
+    {
+      "name": "Right To Play",
+      "kind": "Funder",
+      "website": "https://righttoplay.com",
+      "linkedin": "https://www.linkedin.com/company/right-to-play",
+      "linkedinFirst": false,
+      "country": "Canada (Toronto)",
+      "regions": [
+        "Africa",
+        "Asia"
+      ],
+      "focus": [
+        "Youth",
+        "Refugees & displacement",
+        "Women & girls",
+        "Education & employability"
+      ],
+      "sports": "Play-based & multi-sport methodology",
+      "geography": "Africa, Middle East, Asia & parts of the Americas",
+      "amounts": "Six-figure country programmes; local partners via sub-grants, resources & training",
+      "orgTypes": "Ministries, schools, NGOs — programmes co-developed, not open public calls",
+      "gender": "All",
+      "audience": "Children & youth, incl. displaced communities"
+    },
+    {
+      "name": "RNLI International",
+      "kind": "Funder",
+      "website": "https://rnli.org/what-we-do/international",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Africa",
+        "Asia"
+      ],
+      "focus": [
+        "Water safety",
+        "Youth"
+      ],
+      "sports": "Water safety and survival swimming",
+      "geography": "e.g. Bangladesh, Tanzania (Zanzibar), Ghana",
+      "amounts": "Partnership funding, not open grants",
+      "orgTypes": "Local partner organisations in high-drowning countries",
+      "gender": "All",
+      "audience": "Children and communities at risk of drowning"
+    },
+    {
+      "name": "Roger Federer Foundation",
+      "kind": "Funder",
+      "website": "https://www.rogerfedererfoundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland (Zurich)",
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Youth sport and play",
+      "geography": "6 African countries and Switzerland",
+      "amounts": "Not published; programme funding to selected partners",
+      "orgTypes": "Local partner organisations chosen by the foundation (no open call)",
+      "gender": "All",
+      "audience": "Underprivileged children"
+    },
+    {
+      "name": "Rothschild & Co Foundation (R&Co4Generations)",
+      "kind": "Funder",
+      "website": "https://www.rothschildandco.com/en/about-us/randcofoundation/transforming-lives-through-sport/",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France / United Kingdom",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Education & employability",
+        "Social inclusion",
+        "Mental health & wellbeing",
+        "Women & girls",
+        "Refugees & displacement",
+        "Youth"
+      ],
+      "sports": "Multi-sport (cricket, surf, football, others)",
+      "geography": "24 partner non-profits in 13 countries (2024)",
+      "amounts": "Not published",
+      "orgTypes": "Partner non-profits selected by the foundation (no open call found)",
+      "gender": "All",
+      "audience": "Young people"
+    },
+    {
+      "name": "Royal Life Saving Society Commonwealth",
+      "kind": "Funder",
+      "website": "https://www.rlsscommonwealth.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "Latin America",
+        "Oceania"
+      ],
+      "focus": [
+        "Water safety",
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Lifesaving, water safety, survival swimming",
+      "geography": "29 countries incl. 10 in Africa",
+      "amounts": "Programme partner, not a grant-maker",
+      "orgTypes": "Member lifesaving organisations and partners",
+      "gender": "All",
+      "audience": "Communities at risk of drowning"
+    },
+    {
+      "name": "S4D Resource Toolkit (Sport for Development Network Germany)",
+      "kind": "Resource",
+      "website": "https://www.sport-for-development.com/home",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Germany (Hamburg)",
+      "regions": [
+        "Africa",
+        "Asia",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Climate & environment"
+      ],
+      "sports": "All — knowledge toolkit, not implementer",
+      "geography": "Global (country collection spans Africa, Asia & Latin America)",
+      "amounts": "No funding — manuals, guidelines, frameworks & training materials",
+      "orgTypes": "Open resource for S4D practitioners & programme designers",
+      "gender": "All",
+      "audience": "Trainers, coaches, NGOs designing sport-for-development programmes"
+    },
+    {
+      "name": "Société Générale Foundation — C'est vous l'avenir",
+      "kind": "Funder",
+      "website": "https://fondation.societegenerale.com/en/solidarity/project-submission",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France (Paris)",
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability",
+        "Social inclusion"
+      ],
+      "sports": "Sport as a vehicle for education and employment",
+      "geography": "France and African countries where Société Générale operates",
+      "amounts": "First-time projects up to EUR 50,000 for one year; no more than 30% of project budget",
+      "orgTypes": "Public-interest organisations at least one year old (in accounting terms)",
+      "gender": "All",
+      "audience": "Young people facing economic or socio-cultural hardship"
+    },
+    {
+      "name": "Sport Ability Foundation",
+      "kind": "Funder",
+      "website": "https://www.sportabilityfoundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Not stated",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Para sport & disability"
+      ],
+      "sports": "Adaptive sport, every discipline",
+      "geography": "Worldwide, focus on emerging countries",
+      "amounts": "Small targeted grants (2026 fundraising target USD 10,000)",
+      "orgTypes": "Athletes, coaches and clubs in adaptive sport",
+      "gender": "All",
+      "audience": "Athletes with physical impairments"
+    },
+    {
+      "name": "Sport and Citizenship (Sport et Citoyenneté)",
+      "kind": "Funder",
+      "website": "https://www.sportetcitoyennete.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Social inclusion"
+      ],
+      "sports": "All — policy focus, not implementation",
+      "geography": "Primarily Europe; globally relevant policy debates",
+      "amounts": "Research & advocacy projects; limited direct funding for community work",
+      "orgTypes": "Institutions, sport bodies & researchers",
+      "gender": "All",
+      "audience": "Policymakers & the sport sector"
+    },
+    {
+      "name": "Sport en Commun",
+      "kind": "Funder",
+      "website": "https://www.sportencommun.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [],
+      "sports": "Multi-sport",
+      "geography": "Pan-African",
+      "amounts": "Marketplace connecting projects to funders + hosted calls",
+      "orgTypes": "NGOs, clubs, entrepreneurs, federations",
+      "gender": "All",
+      "audience": "African sport & development projects"
+    },
+    {
+      "name": "Sport England",
+      "kind": "Funder",
+      "website": "https://www.sportengland.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Health & physical activity"
+      ],
+      "sports": "Multi-sport",
+      "geography": "England only",
+      "amounts": "Small Grants £300–15k; larger funds up to £millions",
+      "orgTypes": "Clubs, charities, public bodies",
+      "gender": "All",
+      "audience": "Inactive & underrepresented groups"
+    },
+    {
+      "name": "Sport for Development Coalition (UK)",
+      "kind": "Funder",
+      "website": "https://sportfordevelopmentcoalition.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [],
+      "sports": "Multi-sport",
+      "geography": "United Kingdom",
+      "amounts": "Signposts pooled/partner funding",
+      "orgTypes": "Coalition member organisations",
+      "gender": "All",
+      "audience": "UK sport-for-change sector"
+    },
+    {
+      "name": "Sport for Refugees Coalition (UNHCR)",
+      "kind": "Funder",
+      "website": "https://www.unhcr.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Refugees & displacement"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global displacement contexts (strong in Africa & Americas)",
+      "amounts": "Pledges, partnerships & pooled initiatives",
+      "orgTypes": "NGOs, federations, coalition members",
+      "gender": "All",
+      "audience": "Refugees and host communities"
+    },
+    {
+      "name": "Sport Impact (Africa)",
+      "kind": "Funder",
+      "website": "https://sport-impact.org",
+      "linkedin": "https://www.linkedin.com/company/sport-impact/",
+      "linkedinFirst": false,
+      "country": "Pan-African",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [],
+      "sports": "Multi-sport",
+      "geography": "Pan-African",
+      "amounts": "Structures & manages financing for sport projects",
+      "orgTypes": "NGOs, federations, public & private actors",
+      "gender": "All",
+      "audience": "African sport project developers"
+    },
+    {
+      "name": "sportanddev (Int. Platform on Sport & Development)",
+      "kind": "Resource",
+      "website": "https://www.sportanddev.org",
+      "linkedin": "https://www.linkedin.com/company/the-international-platform-for-sport-and-development",
+      "linkedinFirst": false,
+      "country": "Denmark (operated by ISCA)",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Refugees & displacement"
+      ],
+      "sports": "All — platform, not implementer",
+      "geography": "Global (EN/FR/ES/AR), strong Africa & LatAm network",
+      "amounts": "No direct funding — visibility, knowledge & funding-call listings",
+      "orgTypes": "1,180+ registered organisations across the S4D sector",
+      "gender": "All",
+      "audience": "S4D organisations, funders, researchers, policymakers"
+    },
+    {
+      "name": "Sported (UK)",
+      "kind": "Funder",
+      "website": "https://sported.org.uk",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "Youth"
+      ],
+      "sports": "Multi-sport",
+      "geography": "United Kingdom",
+      "amounts": "Small grants + capacity support",
+      "orgTypes": "Community sport groups, clubs",
+      "gender": "All",
+      "audience": "Underserved young people"
+    },
+    {
+      "name": "Sports for Water Foundation",
+      "kind": "Funder",
+      "website": "https://www.fundraiso.com/en/organisations/sports-for-water-foundation",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland (Egg, Zurich)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Climate & environment",
+        "Education & employability"
+      ],
+      "sports": "Sport as an awareness and fundraising vehicle",
+      "geography": "Worldwide",
+      "amounts": "Project and individual funding; amounts not published",
+      "orgTypes": "Not published; contact the foundation",
+      "gender": "All",
+      "audience": "Communities facing water-supply problems"
+    },
+    {
+      "name": "Stavros Niarchos Foundation",
+      "kind": "Funder",
+      "website": "https://www.snf.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA / Greece",
+      "regions": [
+        "Global"
+      ],
+      "focus": [],
+      "sports": "Multi-sport",
+      "geography": "Global (Greece emphasis)",
+      "amounts": "Wide range, incl. large grants",
+      "orgTypes": "Non-profits, institutions",
+      "gender": "All",
+      "audience": "Varies; sports is a named programme area"
+    },
+    {
+      "name": "TIBU Africa",
+      "kind": "Funder",
+      "website": "https://tibu.africa",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Morocco",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Youth",
+        "Women & girls",
+        "Para sport & disability"
+      ],
+      "sports": "Basketball, multi-sport",
+      "geography": "Morocco + pan-African",
+      "amounts": "Partnerships, incubation & co-created programmes",
+      "orgTypes": "NGOs, social entrepreneurs, institutions",
+      "gender": "All (girls' programmes)",
+      "audience": "Youth, women, people with disabilities"
+    },
+    {
+      "name": "UEFA Foundation for Children",
+      "kind": "Funder",
+      "website": "https://uefafoundation.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Europe",
+        "Global"
+      ],
+      "focus": [
+        "Refugees & displacement",
+        "Youth",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Football",
+      "geography": "Europe + global",
+      "amounts": "Up to ~€100k per project",
+      "orgTypes": "Non-profits, charities",
+      "gender": "All",
+      "audience": "Children (health, education, access to sport, refugees)"
+    },
+    {
+      "name": "UN Partner Portal (radar source)",
+      "kind": "Resource",
+      "website": "https://www.unpartnerportal.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Global (online)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Refugees & displacement",
+        "Youth",
+        "Social inclusion"
+      ],
+      "sports": "All",
+      "geography": "Global",
+      "amounts": "No funding: where UN agencies publish partnership calls",
+      "orgTypes": "NGOs, civil society and academic institutions (free registration and profile verification)",
+      "gender": "All",
+      "audience": "Organisations seeking UN partnerships"
+    },
+    {
+      "name": "UNDP — GEF Small Grants Programme",
+      "kind": "Funder",
+      "website": "https://sgp.undp.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA (New York) / country programmes",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Climate & environment",
+        "Social inclusion"
+      ],
+      "sports": "None directly (community environmental projects)",
+      "geography": "Country programmes worldwide",
+      "amounts": "Up to USD 75,000 (e.g. Zimbabwe), USD 30,000 (Ghana); set per country",
+      "orgTypes": "Local NGOs and community-based organisations in programme countries",
+      "gender": "All",
+      "audience": "Communities managing natural resources"
+    },
+    {
+      "name": "UNESCO — Fit for Life",
+      "kind": "Resource",
+      "website": "https://en.unesco.org/themes/sport-and-anti-doping/fitforlife",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France (Paris)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Health & physical activity",
+        "Mental health & wellbeing",
+        "Gender equality",
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Sport, physical education and physical activity",
+      "geography": "Global",
+      "amounts": "No open grants: partnership model",
+      "orgTypes": "Knowledge, implementation and core partners; champion countries",
+      "gender": "All",
+      "audience": "Young people; policymakers"
+    },
+    {
+      "name": "UNESCO — Fund for the Elimination of Doping in Sport",
+      "kind": "Funder",
+      "website": "https://www.unesco.org/en/sport-and-anti-doping/fund",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Education & employability"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global (priority to developing countries)",
+      "amounts": "Project grants, typically modest (tens of thousands USD)",
+      "orgTypes": "Governments / States Parties (NGOs via government partnership)",
+      "gender": "All",
+      "audience": "Athletes, youth, national anti-doping systems"
+    },
+    {
+      "name": "UNHCR — Sport for Protection",
+      "kind": "Funder",
+      "website": "https://www.unhcr.org",
+      "linkedin": "https://www.linkedin.com/company/unhcr",
+      "linkedinFirst": false,
+      "country": "Switzerland (Geneva)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Refugees & displacement",
+        "Youth",
+        "Mental health & wellbeing",
+        "Social inclusion"
+      ],
+      "sports": "Any sport",
+      "geography": "Country by country",
+      "amounts": "Country grants, e.g. up to USD 40,000 (South Africa) or IDR 120M a year (Indonesia)",
+      "orgTypes": "Refugee-led organisations and sports NGOs, via the UN Partner Portal",
+      "gender": "All",
+      "audience": "Forcibly displaced and host-community young people"
+    },
+    {
+      "name": "UNICEF — Country partnership calls (sport and child protection)",
+      "kind": "Funder",
+      "website": "https://www.unicef.org",
+      "linkedin": "https://www.linkedin.com/company/unicef",
+      "linkedinFirst": false,
+      "country": "USA (New York) / country offices",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Women & girls",
+        "Mental health & wellbeing",
+        "Social inclusion",
+        "Refugees & displacement"
+      ],
+      "sports": "Sport as a tool for child protection and inclusion",
+      "geography": "Country by country",
+      "amounts": "Varies by call; e.g. USD 150,000 for a 2026–27 Tunisia child-protection project including sport activities",
+      "orgTypes": "Registered NGOs and civil society organisations in the programme country (UN Partner Portal profile required)",
+      "gender": "All",
+      "audience": "Children and adolescents"
+    },
+    {
+      "name": "United Through Sport",
+      "kind": "Funder",
+      "website": "https://www.unitedthroughsport.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "United Kingdom",
+      "regions": [
+        "Africa",
+        "Latin America"
+      ],
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "sports": "Multi-sport (football-led)",
+      "geography": "Africa & South America, expanding to other regions",
+      "amounts": "Mix of funding, equipment & volunteer support; varies by project",
+      "orgTypes": "Local clubs, schools & community organisations — long-term partnerships",
+      "gender": "All",
+      "audience": "Disadvantaged children & youth — education, health, life skills"
+    },
+    {
+      "name": "UNODC — Youth Crime Prevention through Sport",
+      "kind": "Funder",
+      "website": "https://www.unodc.org/sports",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Austria (Vienna)",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Youth",
+        "Peace & social cohesion",
+        "Mental health & wellbeing",
+        "Education & employability"
+      ],
+      "sports": "Any sport (Line Up Live Up curriculum)",
+      "geography": "12+ countries incl. Algeria, Ecuador, Mexico, Nigeria, Senegal, Uganda",
+      "amounts": "Past CSO small grants USD 25,000–50,000 for up to one year",
+      "orgTypes": "Civil society organisations in programme countries, when a grant scheme runs",
+      "gender": "All",
+      "audience": "Young people aged 13–18 at risk of crime, violence and drug use"
+    },
+    {
+      "name": "W.K. Kellogg Foundation",
+      "kind": "Funder",
+      "website": "https://www.wkkf.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "USA",
+      "regions": [
+        "Latin America"
+      ],
+      "focus": [
+        "Youth"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "Mexico, Haiti, USA",
+      "amounts": "By request, year-round",
+      "orgTypes": "Non-profits, community organisations",
+      "gender": "All",
+      "audience": "Children, families, communities"
+    },
+    {
+      "name": "Win Win Afrique",
+      "kind": "Funder",
+      "website": "https://winwinafrique.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Côte d'Ivoire",
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Health & physical activity",
+        "Education & employability"
+      ],
+      "sports": "Multi-sport (AGORA complexes)",
+      "geography": "Côte d'Ivoire + West Africa",
+      "amounts": "Infrastructure & programme partnerships",
+      "orgTypes": "Public authorities, NGOs, sponsors",
+      "gender": "All",
+      "audience": "Urban communities — education, health, economic development"
+    },
+    {
+      "name": "Women Win",
+      "kind": "Funder",
+      "website": "https://www.womenwin.org",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Netherlands",
+      "regions": [
+        "Africa",
+        "Latin America",
+        "Global"
+      ],
+      "focus": [
+        "Women & girls",
+        "Youth"
+      ],
+      "sports": "Multi-sport",
+      "geography": "Global South focus",
+      "amounts": "Grants via funds it stewards (varies)",
+      "orgTypes": "Grassroots women's/girls' organisations, NGOs",
+      "gender": "Women & girls",
+      "audience": "Adolescent girls & young women"
+    },
+    {
+      "name": "Yunus Sports Hub",
+      "kind": "Funder",
+      "website": "https://www.yunussportshub.com",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "France",
+      "regions": [
+        "Global"
+      ],
+      "focus": [],
+      "sports": "Multi-sport",
+      "geography": "Global",
+      "amounts": "Co-creation / social business models rather than classic grants",
+      "orgTypes": "Social businesses, NGOs, event organisers",
+      "gender": "All",
+      "audience": "Communities via sport-based social business"
+    },
+    {
+      "name": "Z Zurich Foundation",
+      "kind": "Funder",
+      "website": "https://www.zurich.foundation",
+      "linkedin": "",
+      "linkedinFirst": false,
+      "country": "Switzerland",
+      "regions": [
+        "Global"
+      ],
+      "focus": [
+        "Mental health & wellbeing",
+        "Youth",
+        "Social inclusion",
+        "Health & physical activity"
+      ],
+      "sports": "Sport as a vehicle",
+      "geography": "Global (where Zurich operates)",
+      "amounts": "Multi-year programmes, often CHF 100k+",
+      "orgTypes": "NGOs, partnerships with Zurich business units",
+      "gender": "All",
+      "audience": "Young people, vulnerable groups"
+    }
+  ]
+}

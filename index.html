@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funding opportunities for paddle sport · Paddle Worldwide</title>
+  <meta name="description" content="Open calls for projects and the funders behind them, selected by Paddle Worldwide for national federations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=DM+Mono:wght@400;500&display=swap">
+  <style>
+    :root { --orange:#FF5A00; --ink:#000; --navy:#00145A; --aqua:#00DCFF; --aqua-25:#BFF6FF; --aqua-10:#E5FBFF; --orange-10:#FFEFE5;
+      --field:#F5F5F3; --card:#fff; --muted:#595959; --line:#DEDEDA; --radius:12px; }
+    * { box-sizing:border-box; }
+    html { scroll-padding-top:150px; }
+    body { margin:0; background:var(--field); color:var(--ink); font-family:'Inter Tight', Arial, sans-serif; font-size:15px; line-height:1.45; }
+    a { color:inherit; }
+    button { font:inherit; color:inherit; cursor:pointer; }
+    :focus-visible { outline:2px solid var(--orange); outline-offset:2px; }
+    .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+    .skip { position:absolute; left:-9999px; top:8px; background:#000; color:#fff; padding:8px 14px; border-radius:8px; z-index:100; }
+    .skip:focus { left:12px; }
+    .vh { position:absolute !important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+    /* Header and hero */
+    .top { background:#fff; border-bottom:1px solid var(--line); }
+    .top .wrap { display:flex; align-items:center; justify-content:space-between; gap:16px; height:68px; }
+    .top img { height:32px; width:auto; display:block; }
+    .top a.home { font-size:13.5px; text-decoration:underline; text-decoration-color:var(--orange); text-decoration-thickness:2px; text-underline-offset:3px; }
+    .hero { color:#fff; padding:36px 0 30px;
+      background: radial-gradient(55% 140% at 100% 0%, var(--orange) 0%, rgba(255,90,0,0) 60%),
+                  radial-gradient(45% 120% at 70% 140%, rgba(0,220,255,.55), transparent 62%), var(--navy); }
+    .hero .wrap { display:flex; justify-content:space-between; align-items:flex-end; gap:28px; flex-wrap:wrap; }
+    .hero h1 { font-size:40px; line-height:1.05; margin:0 0 10px; font-weight:700; max-width:640px; }
+    .hero p { margin:0; max-width:580px; font-size:16px; }
+    .stats { display:flex; gap:26px; }
+    .stat b { display:block; font-family:'DM Mono', monospace; font-weight:400; font-size:40px; line-height:1; }
+    .stat span { font-size:13px; }
+
+    /* Sticky toolbar: view switcher + search + filters button */
+    .toolbar { position:sticky; top:0; z-index:20; background:rgba(245,245,243,.94); backdrop-filter:saturate(1.4) blur(8px); border-bottom:1px solid var(--line); }
+    .toolbar .wrap { display:flex; align-items:center; gap:14px; padding-top:12px; padding-bottom:12px; flex-wrap:wrap; }
+    .seg { display:inline-flex; background:#fff; border:1px solid var(--line); border-radius:99px; padding:4px; gap:2px; }
+    .seg button { border:0; background:transparent; border-radius:99px; padding:8px 16px; font-weight:600; font-size:14px; color:var(--muted); display:inline-flex; gap:8px; align-items:center; }
+    .seg button[aria-selected="true"] { background:#000; color:#fff; }
+    .seg .count { font-family:'DM Mono', monospace; font-weight:400; font-size:12px; opacity:.85; }
+    .search { position:relative; flex:1; min-width:220px; max-width:460px; }
+    .search input { width:100%; border:1px solid var(--line); border-radius:99px; padding:10px 40px 10px 16px; font:inherit; background:#fff; }
+    .search input:focus { outline:2px solid var(--orange); outline-offset:1px; border-color:var(--orange); }
+    .search button { position:absolute; right:6px; top:50%; transform:translateY(-50%); border:0; background:transparent; width:30px; height:30px; border-radius:50%; font-size:18px; color:var(--muted); }
+    .search button:hover { background:var(--field); }
+    .filters-btn { display:none; border:1px solid #000; background:#000; color:#fff; border-radius:99px; padding:9px 16px; font-family:'DM Mono', monospace; font-size:12px; text-transform:uppercase; }
+
+    /* Layout */
+    .layout { display:grid; grid-template-columns:300px 1fr; gap:32px; padding-top:24px; padding-bottom:56px; align-items:start; }
+    .filters { position:sticky; top:84px; max-height:calc(100vh - 100px); overflow:auto; padding-right:4px; }
+    .filters section { padding:0 0 22px; }
+    .filters h2 { font-size:13px; font-weight:700; margin:0 0 10px; letter-spacing:.2px; }
+    .hint { color:var(--muted); font-size:12.5px; margin:8px 0 0; }
+    .sheet-head, .sheet-foot { display:none; }
+    .chips { display:flex; flex-wrap:wrap; gap:6px; }
+    .chip { border:1px solid var(--line); background:#fff; border-radius:99px; padding:6px 12px; font-size:13px; color:var(--ink); display:inline-flex; gap:6px; align-items:center; }
+    .chip:hover { border-color:#000; }
+    .chip[aria-pressed="true"] { background:#000; border-color:#000; color:#fff; }
+    .chip .n { font-family:'DM Mono', monospace; font-size:11px; opacity:.7; }
+    .chip[aria-disabled="true"] { opacity:.45; }
+
+    /* Coverage by focus area: an interactive bar chart that filters */
+    .bars { display:flex; flex-direction:column; gap:4px; }
+    .bar { display:grid; grid-template-columns:1fr 34px; gap:10px; align-items:center; width:100%; text-align:left; background:transparent; border:1px solid transparent; border-radius:8px; padding:6px 8px; }
+    .bar:hover { background:#fff; border-color:var(--line); }
+    .bar .lab { display:block; font-size:13.5px; margin-bottom:5px; }
+    .bar .track { display:block; height:6px; background:#E4E4E0; border-radius:99px; overflow:hidden; }
+    .bar .fill { display:block; height:100%; background:var(--orange); border-radius:99px; transition:width .25s ease; }
+    .bar .num { font-family:'DM Mono', monospace; font-size:12px; color:var(--muted); text-align:right; }
+    .bar[aria-pressed="true"] { background:#000; color:#fff; border-color:#000; }
+    .bar[aria-pressed="true"] .track { background:rgba(255,255,255,.25); }
+    .bar[aria-pressed="true"] .num { color:#fff; }
+    .bar.zero { opacity:.45; }
+
+    /* Results */
+    .results-head { display:flex; align-items:center; gap:10px 14px; flex-wrap:wrap; margin-bottom:14px; }
+    .result-count { font-weight:600; margin:0; }
+    .active { display:flex; flex-wrap:wrap; gap:6px; flex:1; }
+    .pill { display:inline-flex; align-items:center; gap:6px; background:var(--orange-10); border:1px solid #FFD2B8; border-radius:99px; padding:4px 6px 4px 11px; font-size:12.5px; }
+    .pill button { border:0; background:transparent; width:20px; height:20px; border-radius:50%; line-height:1; }
+    .pill button:hover { background:rgba(0,0,0,.08); }
+    .linkbtn { border:0; background:none; padding:0; font-size:13px; text-decoration:underline; text-decoration-color:var(--orange); text-decoration-thickness:2px; text-underline-offset:3px; }
+    .sort { margin-left:auto; font-size:13px; color:var(--muted); display:flex; align-items:center; gap:8px; }
+    .sort select { font:inherit; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:6px 8px; background:#fff; }
+    .list { display:flex; flex-direction:column; gap:12px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:18px 20px; transition:border-color .15s ease, box-shadow .15s ease; }
+    .card:hover { border-color:#BDBDB7; box-shadow:0 6px 18px rgba(0,20,90,.06); }
+    .call { display:grid; grid-template-columns:78px 1fr; gap:18px; }
+    .days { border-radius:8px; padding:9px 6px; text-align:center; align-self:start; font-family:'DM Mono', monospace; }
+    .days b { display:block; font-weight:500; font-size:24px; line-height:1; }
+    .days span { display:block; font-size:10.5px; margin-top:4px; }
+    .soon { background:var(--orange); color:#000; } .mid { background:var(--navy); color:#fff; } .later { background:var(--aqua-25); color:var(--navy); } .rolling { background:#E8E8E4; color:var(--muted); }
+    .org { font-size:13px; font-weight:600; color:var(--muted); border:0; background:none; padding:0; text-align:left; }
+    .org::before { content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--orange); margin-right:7px; vertical-align:1px; }
+    button.org:hover { color:#000; text-decoration:underline; text-decoration-color:var(--orange); }
+    .card h3 { font-size:19px; line-height:1.15; margin:4px 0 8px; }
+    .card p { margin:0 0 8px; }
+    .label { font-weight:600; }
+    .tags { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 0; }
+    .tag { background:var(--aqua-10); color:var(--navy); font-size:12px; font-weight:600; padding:3px 9px; border-radius:99px; }
+    .tag.region { background:var(--navy); color:#fff; }
+    .tag.kind { background:#000; color:#fff; }
+    .tag.resource { background:#E8E8E4; color:var(--muted); }
+    .tag.linkedin { background:var(--orange-10); color:#000; border:1px solid #FFD2B8; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; margin-top:12px; font-size:13.5px; color:var(--muted); }
+    .meta b { color:var(--ink); font-weight:600; }
+    .cta { margin-left:auto; background:#000; color:#fff; border:1px solid #000; border-radius:99px; padding:9px 16px; font-family:'DM Mono', monospace; font-size:12px; text-transform:uppercase; text-decoration:none; white-space:nowrap; }
+    .cta:hover { background:var(--orange); border-color:var(--orange); color:#000; }
+    .facts { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:10px 22px; margin-top:12px; font-size:14px; }
+    .k { display:block; font-size:12px; font-weight:600; color:var(--muted); margin-bottom:2px; }
+    details { margin-top:10px; }
+    summary { cursor:pointer; font-size:13px; font-weight:600; color:var(--muted); }
+    summary:hover { color:#000; }
+    .links { display:flex; gap:16px; margin-top:12px; font-size:13.5px; }
+    .links a { font-weight:600; text-decoration:underline; text-decoration-color:var(--orange); text-decoration-thickness:2px; text-underline-offset:3px; }
+    .empty { background:#fff; border:1px dashed var(--line); border-radius:var(--radius); padding:34px; text-align:center; color:var(--muted); }
+    .empty .linkbtn { margin-top:8px; }
+    .skel { height:120px; border-radius:var(--radius); background:linear-gradient(90deg,#ececea 25%,#f6f6f4 37%,#ececea 63%); background-size:400% 100%; animation:sh 1.4s ease infinite; }
+    @keyframes sh { 0% { background-position:100% 50%; } 100% { background-position:0 50%; } }
+    footer { border-top:1px solid var(--line); background:#fff; padding:22px 0 30px; font-size:13px; color:var(--muted); }
+    footer p { margin:0 0 6px; max-width:760px; }
+
+    /* Embedded on paddleworldwide.com */
+    .embed body { background:transparent; }
+    .embed .top, .embed .hero, .embed footer { display:none; }
+    .embed .toolbar { position:static; background:transparent; backdrop-filter:none; }
+
+    /* Mobile: filters become a bottom sheet */
+    @media (max-width: 900px) {
+      .layout { grid-template-columns:1fr; }
+      .filters-btn { display:inline-flex; gap:6px; }
+      .filters { position:fixed; left:0; right:0; bottom:0; top:auto; max-height:82vh; background:#fff; border-radius:18px 18px 0 0; z-index:50;
+        padding:0 20px 0; transform:translateY(105%); transition:transform .25s ease; box-shadow:0 -12px 40px rgba(0,0,0,.18); }
+      .filters.open { transform:translateY(0); }
+      .sheet-head { display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; background:#fff; padding:16px 0 12px; font-weight:700; font-size:16px; z-index:1; }
+      .sheet-head button { border:0; background:var(--field); border-radius:99px; padding:6px 12px; font-size:13px; }
+      .sheet-foot { display:block; position:sticky; bottom:0; background:#fff; padding:12px 0 18px; border-top:1px solid var(--line); }
+      .sheet-foot .cta { display:block; width:100%; text-align:center; margin:0; padding:12px; }
+      .backdrop { position:fixed; inset:0; background:rgba(0,20,90,.45); z-index:40; }
+      .hero h1 { font-size:30px; } .stat b { font-size:30px; }
+      .search { order:3; max-width:none; flex-basis:100%; }
+      .call { grid-template-columns:1fr; gap:10px; } .days { justify-self:start; min-width:78px; }
+      .cta { margin-left:0; }
+      .sort { margin-left:0; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition:none !important; animation:none !important; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+  <header class="top"><div class="wrap">
+    <a href="https://www.paddleworldwide.com" aria-label="Paddle Worldwide home"><img src="pw-logo.png" alt="Paddle Worldwide"></a>
+    <a class="home" href="https://www.paddleworldwide.com">paddleworldwide.com</a>
+  </div></header>
+
+  <section class="hero"><div class="wrap">
+    <div>
+      <h1>Funding opportunities for paddle sport</h1>
+      <p>Open calls for projects and the funders behind them, selected by Paddle Worldwide for national federations.</p>
+    </div>
+    <div class="stats" aria-hidden="true">
+      <div class="stat"><b id="statCalls">–</b><span>open calls</span></div>
+      <div class="stat"><b id="statSoon">–</b><span>closing within 30 days</span></div>
+      <div class="stat"><b id="statFunders">–</b><span>funders</span></div>
+    </div>
+  </div></section>
+
+  <div class="toolbar"><div class="wrap">
+    <div class="seg" role="tablist" aria-label="Choose a view">
+      <button role="tab" id="tab-calls" aria-controls="results" data-tab="calls">Open calls <span class="count" id="countCalls"></span></button>
+      <button role="tab" id="tab-funders" aria-controls="results" data-tab="funders">Funders <span class="count" id="countFunders"></span></button>
+    </div>
+    <div class="search" role="search">
+      <label for="q" class="vh">Search</label>
+      <input id="q" type="search" autocomplete="off" placeholder="Search funders, topics, countries">
+      <button id="qclear" type="button" aria-label="Clear search" hidden>×</button>
+    </div>
+    <button id="filtersBtn" class="filters-btn" type="button" aria-controls="filters" aria-expanded="false">Filters <span id="filterCount"></span></button>
+  </div></div>
+
+  <div class="wrap layout">
+    <aside id="filters" class="filters" aria-label="Filters">
+      <div class="sheet-head"><span>Filters</span><button id="closeFilters" type="button">Close</button></div>
+      <section>
+        <h2 id="h-region">Region</h2>
+        <div id="regionChips" class="chips" role="group" aria-labelledby="h-region"></div>
+        <p class="hint">Opportunities open worldwide are always included.</p>
+      </section>
+      <section>
+        <h2 id="h-focus">Coverage by focus area</h2>
+        <div id="focusBars" class="bars" role="group" aria-labelledby="h-focus"></div>
+        <p class="hint">Tap one or more focus areas to filter. Numbers update with your other choices.</p>
+      </section>
+      <section id="kindSection" hidden>
+        <h2 id="h-kind">Type</h2>
+        <div id="kindChips" class="chips" role="group" aria-labelledby="h-kind"></div>
+      </section>
+      <div class="sheet-foot"><button id="applyFilters" class="cta" type="button">Show results</button></div>
+    </aside>
+
+    <main id="results" tabindex="-1" aria-labelledby="resultCount">
+      <div class="results-head">
+        <p id="resultCount" class="result-count" aria-live="polite">Loading…</p>
+        <div id="activeChips" class="active"></div>
+        <label class="sort">Sort <select id="sort"></select></label>
+      </div>
+      <div id="list" class="list"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+    </main>
+  </div>
+
+  <footer><div class="wrap">
+    <p>Always confirm eligibility, amounts and deadlines on the funder's own page before applying. A listing here does not mean Paddle Worldwide endorses or partners with the funder.</p>
+    <p id="updated"></p>
+  </div></footer>
+  <div id="backdrop" class="backdrop" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

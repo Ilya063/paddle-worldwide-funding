@@ -1,0 +1,7 @@
+# Used by Cloudflare Pages and Netlify (Vercel uses vercel.json instead).
+/*
+  Content-Security-Policy: frame-ancestors 'self' https://paddleworldwide.com https://*.paddleworldwide.com
+  X-Content-Type-Options: nosniff
+
+/radar.json
+  Cache-Control: public, max-age=0, must-revalidate
