@@ -1,6 +1,87 @@
 {
-  "updated": "2026-12-08T13:33:10.561Z",
-  "calls": [],
+  "updated": "2026-12-08T15:27:59.000Z",
+  "calls": [
+    {
+      "organisation": "European Commission (EACEA)",
+      "title": "Sport Supports – emergency sport actions for youth",
+      "summary": "EU preparatory action supporting sport projects that help children and young people affected by humanitarian crisis and mass migration in the context of war to integrate into their communities.",
+      "criteria": "Legal entities in EU Member States and overseas countries and territories; international organisations are also eligible. Check the call document for consortium rules.",
+      "audience": "Children and young people affected by war-related displacement",
+      "region": "Europe",
+      "amount": "Total budget about EUR 400,000 (verify in the call document)",
+      "deadline": "2027-01-07",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/PPPA-SPORT-2026-EMERGENCY-YOUTH",
+      "focus": [
+        "Refugees & displacement",
+        "Youth",
+        "Social inclusion",
+        "Mental health & wellbeing"
+      ]
+    },
+    {
+      "organisation": "Erasmus+ Sport (EU)",
+      "title": "Not-for-profit European sport events (2027 call)",
+      "summary": "Lump-sum grants for sport events with a European dimension that promote volunteering, social inclusion, equal opportunities, gender equality and healthy lifestyles. A separate large-scale event strand has the same deadline.",
+      "criteria": "Consortia of organisations from Erasmus+ programme countries (local events need organisations from at least three countries). Check whether your country takes part in Erasmus+.",
+      "audience": "Event organisers, federations and clubs",
+      "region": "Europe",
+      "amount": "EUR 200,000 / 300,000 / 450,000 depending on event type (verify in the call)",
+      "deadline": "2027-01-19",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SNCESE",
+      "focus": [
+        "Social inclusion",
+        "Gender equality",
+        "Health & physical activity"
+      ]
+    },
+    {
+      "organisation": "Erasmus+ Sport (EU)",
+      "title": "Small-scale partnerships in the field of sport (2027 call, opens 17 December 2026)",
+      "summary": "Entry-level Erasmus+ partnerships for grassroots sport organisations, smaller clubs and newcomers to the programme. Projects run 6 to 24 months.",
+      "criteria": "At least two organisations from two different Erasmus+ programme countries. Submissions open on 17 December 2026.",
+      "audience": "Grassroots clubs and newcomers to Erasmus+",
+      "region": "Europe",
+      "amount": "Lump sum (EUR 30,000 or 60,000 in recent calls; check the 2027 Programme Guide)",
+      "deadline": "2027-03-09",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP",
+      "focus": [
+        "Social inclusion",
+        "Health & physical activity",
+        "Youth"
+      ]
+    },
+    {
+      "organisation": "Erasmus+ Sport (EU)",
+      "title": "Cooperation partnerships in the field of sport (2027 call, opens 17 December 2026)",
+      "summary": "Transnational partnerships that strengthen sport organisations, good governance, integrity, inclusion and participation in sport and physical activity.",
+      "criteria": "At least three organisations from three different Erasmus+ programme countries. Submissions open on 17 December 2026.",
+      "audience": "Federations, clubs, universities and NGOs working in sport",
+      "region": "Europe",
+      "amount": "Lump sum (EUR 120,000, 250,000 or 400,000 in recent calls; check the 2027 Programme Guide)",
+      "deadline": "2027-03-09",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP",
+      "focus": [
+        "Social inclusion",
+        "Gender equality",
+        "Health & physical activity"
+      ]
+    },
+    {
+      "organisation": "Sported (UK)",
+      "title": "Cash4Clubs 2027 small grants (UK and Ireland)",
+      "summary": "Grants to help grassroots clubs keep going or grow sport and physical activity for adults, prioritising areas of high deprivation and under-represented groups. Funded by Flutter UK & Ireland, a betting company.",
+      "criteria": "Not-for-profit clubs, charities and community groups in the UK or Ireland that work only with adults aged 18 and over. One application per club.",
+      "audience": "Adult community sport clubs",
+      "region": "Europe",
+      "amount": "GBP 2,000 (EUR 2,000 in Ireland)",
+      "deadline": "2027-01-01",
+      "link": "https://sported.org.uk/cash4clubs/",
+      "focus": [
+        "Social inclusion",
+        "Health & physical activity"
+      ]
+    }
+  ],
   "funders": [
     {
       "name": "ACJ Montevideo — YMCA Uruguay",
