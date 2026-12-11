@@ -3,7 +3,7 @@
 
   var FOCUS = ["Refugees & displacement", "Mental health & wellbeing", "Women & girls", "Gender equality", "Youth",
     "Para sport & disability", "Social inclusion", "Education & employability", "Health & physical activity",
-    "Peace & social cohesion", "Climate & environment", "Water safety"];
+    "Peace & social cohesion", "Climate & environment", "Water safety", "Safeguarding & integrity"];
   var REGIONS = ["Africa", "Asia", "Europe", "Latin America", "Oceania", "Global", "Other"];
   var ISO = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -216,7 +216,7 @@
 
   function funderCard(f) {
     var tags = el("div", { class: "tags" });
-    tags.appendChild(chip(f.kind === "Resource" ? "resource" : "kind", f.kind === "Resource" ? "Platform or partner" : "Funder"));
+    tags.appendChild(chip(f.kind === "Resource" ? "resource" : "kind", f.role || (f.kind === "Resource" ? "Platform or partner" : "Funder")));
     if (f.linkedinFirst && safeUrl(f.linkedin)) tags.appendChild(chip("linkedin", "Calls posted on LinkedIn"));
     (f.regions || []).forEach(function (r) { tags.appendChild(chip("region", r)); });
     (f.focus || []).forEach(function (x) { tags.appendChild(chip("", x)); });
@@ -232,7 +232,8 @@
       tags,
       el("div", { class: "facts" }, [
         f.amounts ? el("div", null, [el("span", { class: "k", text: "Typical support" }), f.amounts]) : null,
-        f.orgTypes ? el("div", null, [el("span", { class: "k", text: "Who can apply" }), f.orgTypes]) : null
+        f.orgTypes ? el("div", null, [el("span", { class: "k", text: "Who can apply" }), f.orgTypes]) : null,
+        f.federationAccess && f.federationAccess !== "Eligibility unverified" && f.federationAccess !== "Not a funding route" ? el("div", null, [el("span", { class: "k", text: "Route for federations" }), f.federationAccess]) : null
       ]),
       more.length ? el("details", null, [el("summary", { text: "More details" }), el("div", { class: "facts" }, more.map(function (m) {
         return el("div", null, [el("span", { class: "k", text: m[0] }), m[1]]);
