@@ -1,8 +1,439 @@
 {
-  "updated": "2026-12-11T14:39:13.126Z",
+  "updated": "2026-12-11T14:54:20.851Z",
   "calls": [
     {
-      "id": "mo6wequcmxj3dgwi",
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "bkq6pc25mxj3wxab",
+      "organisation": "FIFA Global Citizen Education Fund",
+      "title": "Football-based education fund",
+      "summary": "Uses football to expand educational access through sports-based methodologies and infrastructure, Global South focus.",
+      "criteria": "Non-profits using football-based methodologies; USD 50k–250k.",
+      "deadline": "Rolling (open all year)",
+      "amount": "USD 50k–250k",
+      "audience": "Children & youth",
+      "region": "Global",
+      "focus": [
+        "Youth",
+        "Education & employability"
+      ],
+      "link": "https://www.globalcitizen.org/en/projects/fifa-global-citizen-education-fund/"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "kgtwnk20mxj3wxac",
+      "organisation": "Draper Richards Kaplan Foundation",
+      "title": "DRK venture philanthropy grant",
+      "summary": "USD 300k over three years for early-stage, high-potential social organisations, including sport-for-development models.",
+      "criteria": "3+ years of operations, full-time leadership; rolling applications.",
+      "deadline": "Rolling (open all year)",
+      "amount": "USD 300k / 3 years",
+      "audience": "Early-stage non-profits & social enterprises",
+      "region": "Global",
+      "focus": [
+        "Education & employability",
+        "Health & physical activity"
+      ],
+      "link": "https://www.drkfoundation.org/apply-for-funding/"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "o8ym49e3mxj3wxac",
+      "organisation": "W.K. Kellogg Foundation",
+      "title": "Youth & community development grants",
+      "summary": "Supports the wellbeing of children, families and communities; sport-based youth programmes fit within priority places.",
+      "criteria": "Non-profits working in Mexico, Haiti or the US; amount by request.",
+      "deadline": "Rolling (open all year)",
+      "amount": "By request",
+      "audience": "Children, families, communities",
+      "region": "Latin America",
+      "focus": [
+        "Mental health & wellbeing",
+        "Youth"
+      ],
+      "link": "https://www.wkkf.org/grantseekers/"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "1wx44znbmxj3wxac",
+      "organisation": "Peace of Mind Foundation",
+      "title": "Psychosocial support for children",
+      "summary": "Funds psychosocial support projects for children affected by violence or natural disasters — strong fit for sport & mental health programming.",
+      "criteria": "Non-profits; annual calls, USD 50k–150k.",
+      "deadline": "Annual call — check current round",
+      "amount": "USD 50k–150k",
+      "audience": "Children affected by violence/disasters",
+      "region": "Latin America",
+      "focus": [
+        "Mental health & wellbeing",
+        "Youth",
+        "Health & physical activity",
+        "Peace & social cohesion"
+      ],
+      "link": "https://peaceofmind-foundation.org/"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "23gbj1e3mxj3wxac",
+      "organisation": "MIT Solve — StepForward Challenge",
+      "title": "Essential Innovation Challenge",
+      "summary": "Funds digital literacy and labour inclusion for youth aged 18–24; sport-based employability projects can compete.",
+      "criteria": "Non-profits & social enterprises; annual challenge, up to USD 200k.",
+      "deadline": "Annual cycle — check current round",
+      "amount": "Up to USD 200k",
+      "audience": "Youth 18–24",
+      "region": "Global",
+      "focus": [
+        "Youth",
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "link": "https://solve.mit.edu"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "0jew79jtmxj3wxac",
+      "organisation": "Sport England",
+      "title": "Small Grants Programme",
+      "summary": "Rolling small grants helping community organisations get inactive and underrepresented people active in England.",
+      "criteria": "England-based clubs, charities and community groups; £300–£15,000.",
+      "deadline": "Rolling (open all year)",
+      "amount": "£300–15,000",
+      "audience": "Inactive & underrepresented groups",
+      "region": "Europe",
+      "focus": [
+        "Health & physical activity"
+      ],
+      "link": "https://www.sportengland.org"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "qtjow9nwmxj3wxac",
+      "organisation": "Stavros Niarchos Foundation",
+      "title": "Sports programme — rolling inquiries",
+      "summary": "Accepts funding inquiries year-round; sports is a named programme area covering access, infrastructure and community sport.",
+      "criteria": "Non-profits and institutions; wide grant range.",
+      "deadline": "Rolling (open all year)",
+      "amount": "Varies (incl. large grants)",
+      "audience": "Varies by project",
+      "region": "Global",
+      "focus": [],
+      "link": "https://www.snf.org"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "476gxxu5mxj3wxac",
+      "organisation": "Décathlon Foundation",
+      "title": "Inclusion through sport projects",
+      "summary": "Funds projects using sport to support people in vulnerable situations, in periodic cycles.",
+      "criteria": "Non-profits; each project must be championed by a Decathlon teammate; ~€5k–50k.",
+      "deadline": "Periodic cycles — check current window",
+      "amount": "€5k–50k",
+      "audience": "People in vulnerable situations",
+      "region": "Global",
+      "focus": [
+        "Social inclusion"
+      ],
+      "link": "https://foundation.decathlon.com"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "h693zzrpmxj3wxac",
+      "organisation": "Common Goal",
+      "title": "Network membership & allocations",
+      "summary": "Football-for-good organisations join the vetted network to receive allocations from 1% player/coach pledges and themed initiatives.",
+      "criteria": "Football-based NGOs; rolling admission to the network.",
+      "deadline": "Rolling (open all year)",
+      "amount": "Varies by allocation",
+      "audience": "Youth via football",
+      "region": "Global",
+      "focus": [
+        "Youth"
+      ],
+      "link": "https://www.common-goal.org"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "1emus9izmxj3wxac",
+      "organisation": "Cisco Foundation",
+      "title": "Cisco Global Impact Cash Grants 2026",
+      "summary": "Up to USD 75k for NGOs worldwide with innovative, tech-enabled solutions for social change — sport-based education, inclusion or employability projects with a digital angle can fit.",
+      "criteria": "Registered NGOs aligned with Cisco's impact areas; see programme page for the current cycle.",
+      "deadline": "Check current window",
+      "amount": "Up to USD 75,000",
+      "audience": "NGOs worldwide",
+      "region": "Global",
+      "focus": [
+        "Social inclusion",
+        "Education & employability"
+      ],
+      "link": "https://opportunitiesforyouth.org/2026/04/14/cisco-global-impact-cash-grant-program-empowering-innovative-solutions-for-social-change/"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "i29jbyawmxj3wxac",
+      "organisation": "Grocers' Charity",
+      "title": "Grocers' Charity Grant 2026",
+      "summary": "Funding for small UK charities supporting communities, health and social impact — community sport and wellbeing projects can qualify.",
+      "criteria": "UK registered charities, typically smaller organisations; see the current guidance.",
+      "deadline": "Check current round",
+      "amount": "Small grants",
+      "audience": "UK communities — health & social impact",
+      "region": "Europe",
+      "focus": [
+        "Mental health & wellbeing",
+        "Health & physical activity"
+      ],
+      "link": "https://opportunitiesforyouth.org/2026/04/14/grocers-charity-grant-2026-funding-opportunity-for-uk-charities-supporting-communities-health-and-social-impact/"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "lsg9bdacmxj3wxac",
+      "organisation": "MMD Grant Facility (ICMPD / EU)",
+      "title": "MMD Grant Facility — 2nd call for proposals",
+      "summary": "Supports migration, mobility and policy innovation across Africa and Europe — sport-for-integration projects with refugees and migrants may fit the facility's themes.",
+      "criteria": "Organisations working on Africa–Europe migration & mobility; consult the call documents for eligibility.",
+      "deadline": "Check call documents",
+      "amount": "Varies by lot",
+      "audience": "Migration & mobility actors (refugee inclusion)",
+      "region": "Africa",
+      "focus": [
+        "Refugees & displacement",
+        "Social inclusion"
+      ],
+      "link": "https://opportunitiesforyouth.org/2026/04/14/mmd-grant-facility-2026-call-for-proposals-supporting-migration-mobility-and-policy-innovation-across-africa-and-europe/"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "6i87f9lnmxj3wxac",
+      "organisation": "UNICEF — Country partnership calls (sport and child protection)",
+      "title": "Promote safe and inclusive sports for children (Tunisia)",
+      "summary": "UNICEF Tunisia invites expressions of interest from NGOs for initiatives that use sport to protect children from violence and promote inclusion.",
+      "criteria": "NGOs and non-profits in Tunisia; call in French; apply through the UN Partner Portal.",
+      "deadline": "Open: see UN Partner Portal (posted 23 Oct 2026)",
+      "amount": "Not published",
+      "audience": "Children in Tunisia",
+      "region": "Africa",
+      "focus": [
+        "Youth",
+        "Social inclusion"
+      ],
+      "link": "https://www.unpartnerportal.org"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "1mnpjsacmxj3wxac",
+      "organisation": "UNHCR — Sport for Protection",
+      "title": "Sport for Protection grants for refugee-led organisations",
+      "summary": "Country-by-country grants for regular sports activities with displaced and host-community young people, with training in the Sport for Protection curriculum.",
+      "criteria": "Refugee-led organisations (some calls also open to sports NGOs); apply through the UN Partner Portal.",
+      "deadline": "Rolling: country calls",
+      "amount": "e.g. up to USD 40,000 (South Africa)",
+      "audience": "Forcibly displaced and host-community youth",
+      "region": "Global",
+      "focus": [
+        "Refugees & displacement",
+        "Youth",
+        "Mental health & wellbeing"
+      ],
+      "link": "https://www.unpartnerportal.org"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "1dcypqzbmxj3wxac",
+      "organisation": "UNDP — GEF Small Grants Programme",
+      "title": "GEF Small Grants Programme country calls (environment and freshwater)",
+      "summary": "Community-led environmental projects; several 2026 country calls prioritised freshwater and river-basin management.",
+      "criteria": "Local NGOs and community-based organisations registered in the programme country; co-financing often expected.",
+      "deadline": "Rolling: country calls",
+      "amount": "Up to USD 75,000 (varies by country)",
+      "audience": "Communities in programme countries",
+      "region": "Global",
+      "focus": [
+        "Climate & environment"
+      ],
+      "link": "https://sgp.undp.org"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "08axet58mxj3wxac",
+      "organisation": "UNODC — Youth Crime Prevention through Sport",
+      "title": "Youth crime prevention through sport: CSO small grants",
+      "summary": "Grants for civil society organisations using sport to prevent youth crime, violence and drug use, linked to the Line Up Live Up curriculum.",
+      "criteria": "CSOs in countries where UNODC runs a grant scheme (past: Brazil, South Africa, Kyrgyzstan).",
+      "deadline": "Watch: subject to funding",
+      "amount": "USD 25,000–50,000 (past schemes)",
+      "audience": "Young people aged 13–18 in at-risk communities",
+      "region": "Global",
+      "focus": [
+        "Youth",
+        "Peace & social cohesion"
+      ],
+      "link": "https://www.unodc.org/sports"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "59ovruocmxj3wxac",
+      "organisation": "EOCA — European Outdoor Conservation Association",
+      "title": "Conservation project funding, 2027 round",
+      "summary": "Grants for conservation and restoration projects with a clear link to outdoor users, including rivers, lakes and wetlands.",
+      "criteria": "Non-profits worldwide except US/Canada-based; up to two-year projects; public and member vote stage.",
+      "deadline": "Expected March 2027",
+      "amount": "Up to EUR 30,000",
+      "audience": "Habitats used by outdoor enthusiasts",
+      "region": "Global",
+      "focus": [
+        "Climate & environment"
+      ],
+      "link": "https://www.outdoorconservation.eu"
+    },
+    {
+      "verified": false,
+      "availability": "Check with funder",
+      "openingDate": "",
+      "id": "iw0xco8imxj3wxac",
+      "organisation": "Japan — Grant Assistance for Cultural Grassroots Projects (MOFA)",
+      "title": "Sports equipment grants via Japanese embassies",
+      "summary": "Japanese embassies fund equipment and facilities for culture and sport in developing countries, including sports equipment for sports organisations.",
+      "criteria": "Non-profit organisations in eligible developing countries; apply to the local Japanese embassy.",
+      "deadline": "Rolling: many embassies accept applications all year",
+      "amount": "Set by each embassy",
+      "audience": "Sports organisations in developing countries",
+      "region": "Global",
+      "focus": [
+        "Social inclusion",
+        "Health & physical activity"
+      ],
+      "link": "https://www.mofa.go.jp/policy/oda/category/cultural/index.html"
+    },
+    {
+      "verified": false,
+      "availability": "Opens 2027-03-10",
+      "openingDate": "2027-03-10",
+      "id": "v3cy2cxumxj3wxac",
+      "organisation": "Canadian Tire Jumpstart Charities",
+      "title": "Community Development Grants — 2027 Intake 2",
+      "summary": "Canada only. Access and Youth Development streams. Opens 10 March 2027; not open as of research date.",
+      "criteria": "See linked official criteria and organisation record; verify current eligibility.",
+      "deadline": "2027-04-07",
+      "amount": "Access up to CAD 25,000; Youth Development up to CAD 75,000",
+      "audience": "Programme-specific",
+      "region": "Global",
+      "focus": [
+        "Youth"
+      ],
+      "link": "https://jumpstart.canadiantire.ca/pages/community-development-grants"
+    },
+    {
+      "verified": false,
+      "availability": "Watch for next round",
+      "openingDate": "",
+      "id": "wq05asutmxj3wxac",
+      "organisation": "IPC — Sport for Mobility",
+      "title": "Sport for Mobility — equipment and federation development",
+      "summary": "Streams include equipment grants (for NPCs), classification research and technical-official training grants (for international federations, 2025–2028) and competition support. Classification research grants of EUR 65,000–250,000 are open to IFs working with researchers: relevant to para-canoe. Contact IPC before treating any stream as open.",
+      "criteria": "See linked official criteria and organisation record; verify current eligibility.",
+      "deadline": "",
+      "amount": "Scheme-specific; 2026 classification research EUR 65,000–250,000",
+      "audience": "Programme-specific",
+      "region": "Global",
+      "focus": [
+        "Safeguarding & integrity"
+      ],
+      "link": "https://www.paralympic.org/news/ipc-para-sport-equipment-grants"
+    },
+    {
+      "verified": false,
+      "availability": "Watch for next round",
+      "openingDate": "",
+      "id": "ual7bdtjmxj3wxac",
+      "organisation": "Olympism365 Innovation Hub",
+      "title": "Innovation Hub — monitor future funding rounds",
+      "summary": "IOC, Beyond Sport and Women Win collaboration. Prior calls are not evidence of an open round. Good monitoring target for innovative sport-for-development and sustainable-finance models.",
+      "criteria": "See linked official criteria and organisation record; verify current eligibility.",
+      "deadline": "",
+      "amount": "Historical Grassroots365 up to USD 15,000; Enterprise365 up to USD 60,000",
+      "audience": "Programme-specific",
+      "region": "Global",
+      "focus": [
+        "Women & girls"
+      ],
+      "link": "https://www.olympics.com/ioc/olympism365/innovation-hub"
+    },
+    {
+      "verified": false,
+      "availability": "Watch for next round",
+      "openingDate": "",
+      "id": "sjo8s67omxj3wxac",
+      "organisation": "World Aquatics Foundation — Drowning Prevention Award",
+      "title": "Drowning Prevention Award — verify nomination round",
+      "summary": "Nomination-based recognition of drowning-prevention work. Member federations, continental bodies and partners can nominate. Not unrestricted canoe-development funding; seek aquatics / water-safety partnership.",
+      "criteria": "See linked official criteria and organisation record; verify current eligibility.",
+      "deadline": "",
+      "amount": "Two USD 25,000 awards announced for 2026",
+      "audience": "Programme-specific",
+      "region": "Global",
+      "focus": [
+        "Water safety"
+      ],
+      "link": "https://www.worldaquatics.com/news/4544956/world-aquatics-foundation-launches-drowning-prevention-award"
+    },
+    {
+      "verified": false,
+      "availability": "Watch for next round",
+      "openingDate": "",
+      "id": "zr55q51hmxj3wxac",
+      "organisation": "WADA — Social Science Research Grant Program",
+      "title": "Social Science Research — verify next official call",
+      "summary": "Funds anti-doping behavioural research and prevention, not general sport participation. Current open cycle unconfirmed; verify next official call.",
+      "criteria": "See linked official criteria and organisation record; verify current eligibility.",
+      "deadline": "",
+      "amount": "2025 portfolio USD 464,765 across 9 projects; not a per-project ceiling",
+      "audience": "Programme-specific",
+      "region": "Global",
+      "focus": [
+        "Safeguarding & integrity"
+      ],
+      "link": "https://www.wada-ama.org/en/data-research/social-science-research"
+    },
+    {
+      "verified": true,
+      "availability": "Open",
+      "openingDate": "",
+      "id": "6n99whabmxj3wxac",
       "organisation": "European Commission (EACEA)",
       "title": "Sport Supports – emergency sport actions for youth",
       "summary": "EU preparatory action supporting sport projects that help children and young people affected by humanitarian crisis and mass migration in the context of war to integrate into their communities.",
@@ -20,7 +451,10 @@
       "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/PPPA-SPORT-2026-EMERGENCY-YOUTH"
     },
     {
-      "id": "zxis5pwnmxj3dgwi",
+      "verified": true,
+      "availability": "Open",
+      "openingDate": "",
+      "id": "c6f73fesmxj3wxac",
       "organisation": "Erasmus+ Sport (EU)",
       "title": "Not-for-profit European sport events (2027 call)",
       "summary": "Lump-sum grants for sport events with a European dimension that promote volunteering, social inclusion, equal opportunities, gender equality and healthy lifestyles. A separate large-scale event strand has the same deadline.",
@@ -37,7 +471,50 @@
       "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SNCESE"
     },
     {
-      "id": "le4mn6bemxj3dgwi",
+      "verified": false,
+      "availability": "Opens 2026-12-17",
+      "openingDate": "2026-12-17",
+      "id": "id00tvhdmxj3wxac",
+      "organisation": "Erasmus+ Sport (EU)",
+      "title": "Small-scale partnerships in the field of sport (2027 call, opens 17 December 2026)",
+      "summary": "Entry-level Erasmus+ partnerships for grassroots sport organisations, smaller clubs and newcomers to the programme. Projects run 6 to 24 months.",
+      "criteria": "At least two organisations from two different Erasmus+ programme countries. Submissions open on 17 December 2026.",
+      "deadline": "2027-03-09",
+      "amount": "Lump sum (EUR 30,000 or 60,000 in recent calls; check the 2027 Programme Guide)",
+      "audience": "Grassroots clubs and newcomers to Erasmus+",
+      "region": "Europe",
+      "focus": [
+        "Social inclusion",
+        "Health & physical activity",
+        "Youth"
+      ],
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP"
+    },
+    {
+      "verified": false,
+      "availability": "Opens 2026-12-17",
+      "openingDate": "2026-12-17",
+      "id": "yyasxqzumxj3wxac",
+      "organisation": "Erasmus+ Sport (EU)",
+      "title": "Cooperation partnerships in the field of sport (2027 call, opens 17 December 2026)",
+      "summary": "Transnational partnerships that strengthen sport organisations, good governance, integrity, inclusion and participation in sport and physical activity.",
+      "criteria": "At least three organisations from three different Erasmus+ programme countries. Submissions open on 17 December 2026.",
+      "deadline": "2027-03-09",
+      "amount": "Lump sum (EUR 120,000, 250,000 or 400,000 in recent calls; check the 2027 Programme Guide)",
+      "audience": "Federations, clubs, universities and NGOs working in sport",
+      "region": "Europe",
+      "focus": [
+        "Social inclusion",
+        "Gender equality",
+        "Health & physical activity"
+      ],
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP"
+    },
+    {
+      "verified": true,
+      "availability": "Open",
+      "openingDate": "",
+      "id": "bzo4i8u4mxj3wxac",
       "organisation": "Sported (UK)",
       "title": "Cash4Clubs 2027 small grants (UK and Ireland)",
       "summary": "Grants to help grassroots clubs keep going or grow sport and physical activity for adults, prioritising areas of high deprivation and under-represented groups. Funded by Flutter UK & Ireland, a betting company.",

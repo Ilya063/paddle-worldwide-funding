@@ -33,7 +33,7 @@
     .hero .wrap { display:flex; justify-content:space-between; align-items:flex-end; gap:28px; flex-wrap:wrap; }
     .hero h1 { font-size:40px; line-height:1.05; margin:0 0 10px; font-weight:700; max-width:640px; }
     .hero p { margin:0; max-width:580px; font-size:16px; }
-    .stats { display:flex; gap:26px; }
+    .stats { display:flex; flex-wrap:wrap; gap:18px 26px; }
     .stat b { display:block; font-family:'DM Mono', monospace; font-weight:400; font-size:40px; line-height:1; }
     .stat span { font-size:13px; }
 
@@ -43,6 +43,7 @@
     .seg { display:inline-flex; background:#fff; border:1px solid var(--line); border-radius:99px; padding:4px; gap:2px; }
     .seg button { border:0; background:transparent; border-radius:99px; padding:8px 16px; font-weight:600; font-size:14px; color:var(--muted); display:inline-flex; gap:8px; align-items:center; }
     .seg button[aria-selected="true"] { background:#000; color:#fff; }
+    @media (max-width:560px) { .seg { display:grid; grid-template-columns:repeat(3, 1fr); width:100%; border-radius:18px; } .seg button { flex-direction:column; justify-content:center; gap:2px; padding:7px 6px; font-size:13px; line-height:1.15; text-align:center; border-radius:14px; } }
     .seg .count { font-family:'DM Mono', monospace; font-weight:400; font-size:12px; opacity:.85; }
     .search { position:relative; flex:1; min-width:220px; max-width:460px; }
     .search input { width:100%; border:1px solid var(--line); border-radius:99px; padding:10px 40px 10px 16px; font:inherit; background:#fff; }
@@ -107,6 +108,7 @@
     .tag.region { background:var(--navy); color:#fff; }
     .tag.kind { background:#000; color:#fff; }
     .tag.resource { background:#E8E8E4; color:var(--muted); }
+    .tag.status { background:#E8E8E4; color:#000; } .tag.status.open { background:#000; color:#fff; } .tag.status.soon { background:var(--aqua-25); color:var(--navy); }
     .tag.linkedin { background:var(--orange-10); color:#000; border:1px solid #FFD2B8; }
     .meta { display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; margin-top:12px; font-size:13.5px; color:var(--muted); }
     .meta b { color:var(--ink); font-weight:600; }
@@ -168,6 +170,7 @@
       <div class="stat"><b id="statCalls">–</b><span>open calls</span></div>
       <div class="stat"><b id="statSoon">–</b><span>closing within 30 days</span></div>
       <div class="stat"><b id="statFunders">–</b><span>funders</span></div>
+      <div class="stat"><b id="statPartners">–</b><span>platforms and partners</span></div>
     </div>
   </div></section>
 
@@ -175,6 +178,7 @@
     <div class="seg" role="tablist" aria-label="Choose a view">
       <button role="tab" id="tab-calls" aria-controls="results" data-tab="calls">Open calls <span class="count" id="countCalls"></span></button>
       <button role="tab" id="tab-funders" aria-controls="results" data-tab="funders">Funders <span class="count" id="countFunders"></span></button>
+      <button role="tab" id="tab-partners" aria-controls="results" data-tab="partners">Platforms and Partners <span class="count" id="countPartners"></span></button>
     </div>
     <div class="search" role="search">
       <label for="q" class="vh">Search</label>
@@ -196,10 +200,6 @@
         <h2 id="h-focus">Coverage by focus area</h2>
         <div id="focusBars" class="bars" role="group" aria-labelledby="h-focus"></div>
         <p class="hint">Tap one or more focus areas to filter. Numbers update with your other choices.</p>
-      </section>
-      <section id="kindSection" hidden>
-        <h2 id="h-kind">Type</h2>
-        <div id="kindChips" class="chips" role="group" aria-labelledby="h-kind"></div>
       </section>
       <div class="sheet-foot"><button id="applyFilters" class="cta" type="button">Show results</button></div>
     </aside>

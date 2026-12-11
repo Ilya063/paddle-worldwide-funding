@@ -12,7 +12,8 @@
   if (EMBED) document.documentElement.classList.add("embed");
 
   var data = { calls: [], funders: [], updated: null };
-  var state = { tab: "calls", q: "", region: "", focus: [], kind: "", sort: "" };
+  var state = { tab: "calls", q: "", region: "", focus: [], sort: "" };
+  var TABS = ["calls", "funders", "partners"];
   var $ = function (id) { return document.getElementById(id); };
 
   /* ---------- small helpers ---------- */
@@ -61,16 +62,15 @@
     if (!focus.length) return true;
     return (item.focus || []).some(function (f) { return focus.indexOf(f) !== -1; });
   }
-  function passKind(item, kind) { return state.tab !== "funders" || !kind || item.kind === kind; }
-  function items(tab) { return tab === "calls" ? data.calls : data.funders; }
+  function isPartner(f) { return f.kind === "Resource"; }
+  function items(tab) { return tab === "calls" ? data.calls : data.funders.filter(function (f) { return isPartner(f) === (tab === "partners"); }); }
   function filtered(opts) {
     opts = opts || {};
     var region = "region" in opts ? opts.region : state.region;
     var focus = "focus" in opts ? opts.focus : state.focus;
-    var kind = "kind" in opts ? opts.kind : state.kind;
     var tab = opts.tab || state.tab;
     var saved = state.tab; state.tab = tab;
-    var out = items(tab).filter(function (it) { return passQ(it) && passRegion(it, region) && passFocus(it, focus) && passKind(it, kind); });
+    var out = items(tab).filter(function (it) { return passQ(it) && passRegion(it, region) && passFocus(it, focus); });
     state.tab = saved;
     return out;
   }
@@ -79,12 +79,12 @@
   function readUrl() {
     var h = location.hash.replace(/^#/, "");
     var parts = h.split("?");
-    state.tab = parts[0] === "funders" ? "funders" : "calls";
+    state.tab = TABS.indexOf(parts[0]) !== -1 ? parts[0] : "calls";
     var p = new URLSearchParams(parts[1] || "");
     state.q = p.get("q") || "";
     state.region = REGIONS.indexOf(p.get("region")) !== -1 ? p.get("region") : "";
     state.focus = p.getAll("focus").filter(function (f) { return FOCUS.indexOf(f) !== -1; });
-    state.kind = ["Funder", "Resource"].indexOf(p.get("type")) !== -1 ? p.get("type") : "";
+    if (state.tab === "funders" && p.get("type") === "Resource") state.tab = "partners"; // links made before the third tab
     state.sort = p.get("sort") || "";
   }
   function writeUrl(push) {
@@ -92,7 +92,6 @@
     if (state.q) p.set("q", state.q);
     if (state.region) p.set("region", state.region);
     state.focus.forEach(function (f) { p.append("focus", f); });
-    if (state.tab === "funders" && state.kind) p.set("type", state.kind);
     if (state.sort) p.set("sort", state.sort);
     var qs = p.toString();
     var url = "#" + state.tab + (qs ? "?" + qs : "");
@@ -102,14 +101,15 @@
 
   /* ---------- rendering ---------- */
   function renderTabs() {
-    ["calls", "funders"].forEach(function (t) {
+    TABS.forEach(function (t) {
       var b = $("tab-" + t);
       var on = state.tab === t;
       b.setAttribute("aria-selected", String(on));
       b.tabIndex = on ? 0 : -1;
     });
-    $("countCalls").textContent = filtered({ tab: "calls", kind: "" }).length;
+    $("countCalls").textContent = filtered({ tab: "calls" }).length;
     $("countFunders").textContent = filtered({ tab: "funders" }).length;
+    $("countPartners").textContent = filtered({ tab: "partners" }).length;
   }
 
   function renderRegions() {
@@ -147,21 +147,6 @@
     });
   }
 
-  function renderKind() {
-    var sec = $("kindSection");
-    sec.hidden = state.tab !== "funders";
-    if (sec.hidden) return;
-    var box = $("kindChips");
-    box.textContent = "";
-    [["", "All"], ["Funder", "Funders"], ["Resource", "Platforms and partners"]].forEach(function (k) {
-      var on = state.kind === k[0];
-      box.appendChild(el("button", {
-        type: "button", class: "chip", "aria-pressed": String(on),
-        onclick: function () { state.kind = k[0]; update(false); }
-      }, [k[1], el("span", { class: "n", text: String(filtered({ kind: k[0] }).length) })]));
-    });
-  }
-
   function renderSort() {
     var opts = state.tab === "calls" ? [["deadline", "Closing soonest"], ["funder", "Funder A–Z"]] : [["name", "Name A–Z"], ["country", "Country"]];
     if (!opts.some(function (o) { return o[0] === state.sort; })) state.sort = "";
@@ -178,14 +163,13 @@
     if (state.q) chips.push(["“" + state.q + "”", function () { state.q = ""; $("q").value = ""; }]);
     if (state.region) chips.push([state.region, function () { state.region = ""; }]);
     state.focus.forEach(function (f) { chips.push([f, function () { state.focus = state.focus.filter(function (x) { return x !== f; }); }]); });
-    if (state.tab === "funders" && state.kind) chips.push([state.kind === "Funder" ? "Funders only" : "Platforms and partners", function () { state.kind = ""; }]);
     chips.forEach(function (c) {
       box.appendChild(el("span", { class: "pill" }, [c[0], el("button", { type: "button", "aria-label": "Remove filter " + c[0], text: "×", onclick: function () { c[1](); update(false); } })]));
     });
     if (chips.length > 1) box.appendChild(el("button", { type: "button", class: "linkbtn", text: "Clear all", onclick: clearAll }));
-    var noun = state.tab === "calls" ? ["open call", "open calls"] : ["organisation", "organisations"];
+    var noun = state.tab === "calls" ? ["call", "calls"] : state.tab === "partners" ? ["platform or partner", "platforms and partners"] : ["funder", "funders"];
     $("resultCount").textContent = plural(count, noun[0], noun[1]);
-    var nFilters = (state.region ? 1 : 0) + state.focus.length + (state.tab === "funders" && state.kind ? 1 : 0);
+    var nFilters = (state.region ? 1 : 0) + state.focus.length;
     $("filterCount").textContent = nFilters ? "(" + nFilters + ")" : "";
   }
 
@@ -198,6 +182,8 @@
       n === null ? [el("b", { text: "∞" }), el("span", { text: "Rolling" })]
                  : [el("b", { text: String(n) }), el("span", { text: n === 1 ? "day left" : "days left" })]);
     var tags = el("div", { class: "tags" });
+    var st = statusLabel(c);
+    tags.appendChild(el("span", { class: "tag status" + (c.verified ? " open" : /^Opens/.test(st) ? " soon" : ""), text: st }));
     if (c.region) tags.appendChild(chip("region", c.region));
     (c.focus || []).forEach(function (f) { tags.appendChild(chip("", f)); });
     var meta = el("div", { class: "meta" }, [
@@ -212,6 +198,17 @@
       c.criteria ? el("p", null, [el("span", { class: "label", text: "Who can apply: " }), c.criteria]) : null,
       tags, meta
     ])]);
+  }
+
+  // Only calls Paddle Worldwide has checked on the funder's own page are shown as open.
+  function statusLabel(c) {
+    if (c.verified) return "Open: checked by Paddle Worldwide";
+    var a = c.availability || "";
+    if (/^Opens \d{4}-\d{2}-\d{2}$/.test(a)) return daysLeft(a.slice(6)) > 0 ? "Opens " + fmt(a.slice(6)) : "Open: check with funder";
+    if (a === "Rolling") return "Rolling: check with funder";
+    if (a === "Upcoming") return "Upcoming";
+    if (a === "Watch for next round") return "Watch for next round";
+    return "Not yet verified: check with funder";
   }
 
   function funderCard(f) {
@@ -239,7 +236,7 @@
         return el("div", null, [el("span", { class: "k", text: m[0] }), m[1]]);
       }))]) : null,
       el("div", { class: "meta" }, [
-        openCalls ? el("button", { type: "button", class: "linkbtn", text: plural(openCalls, "open call", "open calls") + " →", onclick: function () { openCallsFor(f.name); } }) : null
+        openCalls ? el("button", { type: "button", class: "linkbtn", text: plural(openCalls, "call", "calls") + " →", onclick: function () { openCallsFor(f.name); } }) : null
       ]),
       links
     ]);
@@ -251,6 +248,7 @@
       return list.slice().sort(s === "funder"
         ? function (a, b) { return a.organisation.localeCompare(b.organisation); }
         : function (a, b) {
+            if (!!a.verified !== !!b.verified) return a.verified ? -1 : 1; // checked calls first
             var da = ISO.test(a.deadline), db = ISO.test(b.deadline);
             if (da && db) return a.deadline.localeCompare(b.deadline);
             if (da !== db) return da ? -1 : 1;
@@ -266,7 +264,7 @@
     var box = $("list");
     box.textContent = "";
     if (!items(state.tab).length) {
-      box.appendChild(el("div", { class: "empty", text: state.tab === "calls" ? "No calls are listed right now. Check back soon, or browse the funders." : "The funder list is empty." }));
+      box.appendChild(el("div", { class: "empty", text: state.tab === "calls" ? "No calls are listed right now. Check back soon, or browse the funders." : "This list is empty." }));
       return;
     }
     if (!list.length) {
@@ -284,7 +282,7 @@
   }
 
   function update(push) {
-    renderTabs(); renderRegions(); renderFocus(); renderKind(); renderSort();
+    renderTabs(); renderRegions(); renderFocus(); renderSort();
     var list = filtered();
     renderActive(list.length);
     renderList(list);
@@ -294,9 +292,11 @@
   }
 
   /* ---------- actions ---------- */
-  function clearAll() { state.q = ""; $("q").value = ""; state.region = ""; state.focus = []; state.kind = ""; update(false); }
-  function switchTab(t) { if (state.tab === t) return; state.tab = t; state.sort = ""; state.kind = ""; update(true); window.scrollTo({ top: 0 }); }
-  function openFunder(name) { state.tab = "funders"; state.kind = ""; state.region = ""; state.focus = []; state.q = name; $("q").value = name; state.sort = ""; update(true); $("results").focus(); }
+  function clearAll() { state.q = ""; $("q").value = ""; state.region = ""; state.focus = []; update(false); }
+  function switchTab(t) { if (state.tab === t) return; state.tab = t; state.sort = ""; update(true); window.scrollTo({ top: 0 }); }
+  function openFunder(name) {
+    var f = data.funders.filter(function (x) { return x.name.toLowerCase() === String(name).toLowerCase(); })[0];
+    state.tab = f && isPartner(f) ? "partners" : "funders"; state.region = ""; state.focus = []; state.q = name; $("q").value = name; state.sort = ""; update(true); $("results").focus(); }
   function openCallsFor(name) { state.tab = "calls"; state.region = ""; state.focus = []; state.q = name; $("q").value = name; state.sort = ""; update(true); $("results").focus(); }
 
   function openSheet(open) {
@@ -312,7 +312,7 @@
     b.addEventListener("click", function () { switchTab(b.getAttribute("data-tab")); });
     b.addEventListener("keydown", function (e) {
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-        var next = b.getAttribute("data-tab") === "calls" ? "funders" : "calls";
+        var i = TABS.indexOf(b.getAttribute("data-tab")), next = TABS[(i + (e.key === "ArrowRight" ? 1 : TABS.length - 1)) % TABS.length];
         switchTab(next); $("tab-" + next).focus(); e.preventDefault();
       }
     });
@@ -343,7 +343,8 @@
       data.updated = d.updated;
       $("statCalls").textContent = data.calls.length;
       $("statSoon").textContent = data.calls.filter(function (c) { var n = daysLeft(c.deadline); return n !== null && n <= 30; }).length;
-      $("statFunders").textContent = data.funders.filter(function (f) { return f.kind !== "Resource"; }).length;
+      $("statFunders").textContent = data.funders.filter(function (f) { return !isPartner(f); }).length;
+      $("statPartners").textContent = data.funders.filter(isPartner).length;
       if (d.updated) $("updated").textContent = "List updated " + new Date(d.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) + ".";
       update(false);
     })
